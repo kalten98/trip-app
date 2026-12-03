@@ -1461,6 +1461,20 @@
    "mrt": "zoo",
    "hours": "Closed Mondays; stops in fog/wind"
   },
+  "zoo_penguin": {
+   "en": "Taipei Zoo Penguin House (Penguin Walk)",
+   "zh": "臺北市立動物園 企鵝館「企鵝走路趣」",
+   "type": "sight",
+   "area": "Maokong 貓空",
+   "lat": 24.995,
+   "lng": 121.58417,
+   "address": "Temperate Zone, Taipei Zoo · 動物園溫帶動物區",
+   "mrt": "zoo",
+   "hours": "Penguin Walk only on dates the zoo announces; 2026 sessions 09:30 + 09:45, 80 people each, below 24 °C",
+   "access": "Standing queue for same-day stickers (1 per person, in person); big crowds; zoo is large and hilly — check shuttle / wheelchair loan",
+   "note": "Backup only: check zoo website for 4–7 Jan dates (~20 Dec, 1–2 Jan)",
+   "verify": true
+  },
   "maokong_station": {
    "en": "Maokong Station (tea houses)",
    "zh": "貓空纜車 貓空站",
@@ -2065,6 +2079,46 @@
      "place": "maokong_station",
      "kind": "visit",
      "note": "Times flexible (half day, not Mondays)"
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "title": "Taipei Zoo Penguin Walk (only if a date is announced) + Maokong",
+   "title_zh": "動物園企鵝走路趣・貓空纜車",
+   "closed": "Only on zoo-announced dates; below 24 °C",
+   "swap_into": [
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "items": [
+    {
+     "time": "08:15",
+     "text": "Lobby → taxi ~25 min (or MRT Brown Line to Taipei Zoo Exit 2, lift)",
+     "place": "hotel",
+     "kind": "travel"
+    },
+    {
+     "time": "08:45",
+     "text": "Buy zoo tickets; one person per sticker queues at the Penguin House entrance",
+     "place": "zoo_penguin",
+     "kind": "visit",
+     "note": "⚠ CHECK FIRST: is a session announced for this day? If not, do not swap in"
+    },
+    {
+     "time": "09:30",
+     "text": "Penguin Walk 09:30–09:45 or 09:45–10:00 + keeper talk",
+     "place": "zoo_penguin",
+     "kind": "visit",
+     "note": "Above 24 °C it becomes an indoor feeding talk"
+    },
+    {
+     "time": "14:00",
+     "text": "Optional: Maokong Gondola + tea house, or back to hotel",
+     "place": "maokong_gondola",
+     "kind": "travel",
+     "note": "Gondola closed Mondays"
     }
    ]
   }
@@ -2850,7 +2904,8 @@
   "Mala Hotpot 馬辣 (Ximen 西門店): Wed 6 Jan 17:00, 4 pax",
   "Confirm hours: Di Wang Shibu 帝王食補 (Shimao 世貿店), Formosa Chang 鬍鬚張 (Huashan 華山店)",
   "Confirm lifts/stairs: Wan Nian Building 萬年大樓, Mala Hotpot 馬辣 2F, Fuhang Soy Milk 阜杭豆漿 2F",
-  "Check escalator direction at 1-escalator MRT exits (direction not in open data)"
+  "Check escalator direction at 1-escalator MRT exits (direction not in open data)",
+  "REMINDER: Taipei Zoo Penguin Walk 企鵝走路趣 — check english.zoo.gov.taipei / news ~20 Dec and again 1–2 Jan for any session on 4–7 Jan. If announced: tell Claude to update spare day S4 with the date, times and sticker rules, then swap it into that day. If none: leave S4 unused"
  ],
  "sources": [
   "02 Itinerary/itinerary-confirmed-261122.md",
