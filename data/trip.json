@@ -676,6 +676,348 @@
     }
    ]
   },
+  "shuanglian": {
+   "en": "Shuanglian",
+   "zh": "雙連",
+   "code": "R12",
+   "recommended": [
+    "2",
+    "1"
+   ],
+   "avoid": [],
+   "note": "Exit 2 lift + escalator; Exit 1 escalators only",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 2,
+     "lift": false,
+     "where_zh": "民生西路72號旁",
+     "no": "1",
+     "lat": 25.057499,
+     "lng": 121.520588,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "民生西路47號",
+     "no": "2",
+     "lat": 25.057825,
+     "lng": 121.520615,
+     "ok": true
+    }
+   ]
+  },
+  "minquan_w": {
+   "en": "Minquan W. Rd",
+   "zh": "民權西路",
+   "code": "R13,O11",
+   "recommended": [
+    "10",
+    "1",
+    "7"
+   ],
+   "avoid": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "note": "Exit 10 lift + escalators; Exit 1 lift; Exit 7 escalators only",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": true,
+     "where_zh": "民權西路72號",
+     "no": "1",
+     "lat": 25.062641,
+     "lng": 121.519454,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "成淵高中後方",
+     "no": "2",
+     "lat": 25.061846,
+     "lng": 121.51963,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "天祥路16巷口",
+     "no": "3",
+     "lat": 25.061704,
+     "lng": 121.51983,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "天祥路48巷35號對面",
+     "no": "4",
+     "lat": 25.061936,
+     "lng": 121.519867,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "承德路3段、撫順街口",
+     "no": "5",
+     "lat": 25.06324045,
+     "lng": 121.5187721,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "承德路2段、民權西路口，近台灣銀行",
+     "no": "6",
+     "lat": 25.06273597,
+     "lng": 121.5188804,
+     "ok": false
+    },
+    {
+     "stairs": 0,
+     "escalators": 2,
+     "lift": false,
+     "where_zh": "民權西路58、60號前",
+     "no": "7",
+     "lat": 25.062699,
+     "lng": 121.520172,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "民權西路、天祥路口，近民權西路48號",
+     "no": "8",
+     "lat": 25.062686,
+     "lng": 121.520563,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "民權西路、天祥路口，近民權西路53號",
+     "no": "9",
+     "lat": 25.062952,
+     "lng": 121.520591,
+     "ok": false
+    },
+    {
+     "stairs": 0,
+     "escalators": 2,
+     "lift": true,
+     "where_zh": "民權西路67、69號前",
+     "no": "10",
+     "lat": 25.062967,
+     "lng": 121.520129,
+     "ok": true
+    }
+   ]
+  },
+  "taipei101": {
+   "en": "Taipei 101 / World Trade Center",
+   "zh": "台北101/世貿",
+   "code": "R03",
+   "recommended": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "avoid": [],
+   "note": "Exit 4 (Taipei 101 B1), 3 and 5: lift + escalator; Exit 2 escalators only",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 2,
+     "lift": false,
+     "where_zh": "信義路5段與莊敬路口、世貿一館旁",
+     "no": "1",
+     "lat": 25.033107,
+     "lng": 121.561671,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 2,
+     "lift": false,
+     "where_zh": "信義路5段與莊敬路口、世貿一館對面",
+     "no": "2",
+     "lat": 25.03284073,
+     "lng": 121.5619435,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 2,
+     "lift": true,
+     "where_zh": "信義路5段20號",
+     "no": "3",
+     "lat": 25.032742,
+     "lng": 121.563646,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "信義路5段7號B1、台北101B1廣場",
+     "no": "4",
+     "lat": 25.033034,
+     "lng": 121.564112,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 2,
+     "lift": true,
+     "where_zh": "信義路5段與市府路口、世貿一館旁",
+     "no": "5",
+     "lat": 25.033102,
+     "lng": 121.563292,
+     "ok": true
+    }
+   ]
+  },
+  "cityhall": {
+   "en": "Taipei City Hall",
+   "zh": "市政府",
+   "code": "BL18",
+   "recommended": [
+    "2",
+    "3"
+   ],
+   "avoid": [
+    "1"
+   ],
+   "note": "Exit 2 lift + escalators, by the bus station; Exit 3 escalator only",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "忠孝東路5段15巷口、市府轉運站對面",
+     "no": "1",
+     "lat": 25.041408,
+     "lng": 121.565459,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 4,
+     "lift": true,
+     "where_zh": "忠孝東路5段2號、近市府轉運站",
+     "no": "2",
+     "lat": 25.040971,
+     "lng": 121.565062,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": false,
+     "where_zh": "忠孝東路5段與松仁路交叉口、近台北市政府消防局",
+     "no": "3",
+     "lat": 25.040903,
+     "lng": 121.567149,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": false,
+     "where_zh": "忠孝東路5段71巷口",
+     "no": "4",
+     "lat": 25.041263,
+     "lng": 121.567181,
+     "ok": true
+    }
+   ]
+  },
+  "taipower": {
+   "en": "Taipower Building",
+   "zh": "台電大樓",
+   "code": "G08",
+   "recommended": [
+    "5",
+    "1",
+    "2"
+   ],
+   "avoid": [
+    "3",
+    "4"
+   ],
+   "note": "Exit 5 lift + escalator; Exit 1/2 escalators only",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 2,
+     "lift": false,
+     "where_zh": "辛亥路1段、羅斯福路3段142巷口",
+     "no": "1",
+     "lat": 25.01962,
+     "lng": 121.528577,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": false,
+     "where_zh": "羅斯福路3段與辛亥路1段交叉口、古亭國小旁",
+     "no": "2",
+     "lat": 25.020192,
+     "lng": 121.529093,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "羅斯福路3段177號",
+     "no": "3",
+     "lat": 25.021179,
+     "lng": 121.527849,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 0,
+     "lift": false,
+     "where_zh": "羅斯福路3段100號、師大路130巷口",
+     "no": "4",
+     "lat": 25.021018,
+     "lng": 121.527297,
+     "ok": false
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "羅斯福路3段126號",
+     "no": "5",
+     "lat": 25.020758,
+     "lng": 121.527739,
+     "ok": true
+    }
+   ]
+  },
   "shilin": {
    "en": "Shilin",
    "zh": "士林",
@@ -1303,7 +1645,7 @@
    "area": "Dadaocheng 大稻埕",
    "lat": 25.0546625,
    "lng": 121.5102536,
-   "address": "Yongle Market · 永樂市場",
+   "address": "21, Sec. 1, Dihua St (Yongle Market) · 迪化街一段21號 永樂市場",
    "mrt": "daqiaotou",
    "access": "Market stall: takeaway, morning queue, sells out",
    "verify": true
@@ -1356,10 +1698,10 @@
    "area": "Dadaocheng 大稻埕",
    "lat": 25.0604793,
    "lng": 121.5094493,
-   "address": "Dadaocheng · 大稻埕",
+   "address": "247, Sec. 1, Dihua St · 迪化街一段247號",
    "mrt": "daqiaotou",
-   "note": "Your link did not open; matched to your saved place — confirm",
-   "verify": true
+   "hours": "Daily 09:00–18:00",
+   "access": "~8 min walk from Daqiaotou"
   },
   "pick_galerie": {
    "en": "GALERIE Bistro",
@@ -1370,6 +1712,196 @@
    "lng": 121.5201334,
    "address": "Chifeng St area, Zhongshan · 中山站 赤峰街",
    "mrt": "zhongshan"
+  },
+  "px_mart": {
+   "en": "PX Mart supermarket, Huashan store",
+   "zh": "全聯福利中心 中正華山店",
+   "type": "shop",
+   "area": "Hotel / Shandao Temple 善導寺",
+   "lat": 25.0441375,
+   "lng": 121.5244217,
+   "address": "86, Sec. 1, Zhongxiao E. Rd · 忠孝東路一段86號",
+   "mrt": "shandao",
+   "hours": "Open until 23:00"
+  },
+  "pick_daifuku22": {
+   "en": "22 Strawberry Daifuku (He Jia)",
+   "zh": "大稻埕22黃金山海戀草莓大福 (賀呷ㄟ)",
+   "type": "food",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.054327,
+   "lng": 121.510074,
+   "address": "22, Sec. 1, Dihua St · 迪化街一段22號",
+   "mrt": "daqiaotou",
+   "hours": "From 10:00",
+   "verify": true
+  },
+  "pick_wanjiafu": {
+   "en": "Prosperity Plaza supermarket buffet, Chongqing store",
+   "zh": "萬家福 重慶店 超市吃到飽",
+   "type": "food",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.0591212,
+   "lng": 121.5140864,
+   "address": "B1, 171, Sec. 2, Chongqing N. Rd · 重慶北路二段171號",
+   "mrt": "daqiaotou",
+   "hours": "Two sittings: 12:00–13:30, 14:00–15:30",
+   "access": "Only ~30 seats; ~NT$288 per adult (Nov 2026 reports)",
+   "verify": true
+  },
+  "pick_haoa": {
+   "en": "Hao A Coffee (matcha)",
+   "zh": "好啊咖啡",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0585317,
+   "lng": 121.5198646,
+   "address": "46 Wanquan St · 萬全街46號",
+   "mrt": "shuanglian",
+   "hours": "12:00–19:30 (Fri–Sat to 23:30)"
+  },
+  "pick_huoshi": {
+   "en": "Huo Shi Desserts (mochi balls, shaved ice)",
+   "zh": "貨室甜品",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0565493,
+   "lng": 121.5204453,
+   "address": "34, Ln. 71, Chifeng St · 赤峰街71巷34號",
+   "mrt": "shuanglian",
+   "hours": "13:00–21:00 (Sat–Sun from 12:30)",
+   "access": "Minimum one item each"
+  },
+  "pick_waku": {
+   "en": "cafe waku (savoury + cake)",
+   "zh": "cafe waku（承德路二段）",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.055698,
+   "lng": 121.5193002,
+   "address": "28, Ln. 75, Sec. 2, Chengde Rd · 承德路二段75巷28號1樓",
+   "mrt": "shuanglian",
+   "hours": "Daily 11:30–20:30"
+  },
+  "pick_hrc": {
+   "en": "Hung Rui Chen Sandwich, Minquan store",
+   "zh": "洪瑞珍三明治新概念店 民權門市",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0625809,
+   "lng": 121.5210102,
+   "address": "42-1 Minquan W. Rd · 民權西路42-1號",
+   "mrt": "minquan_w",
+   "hours": "Mon–Fri 08:00–19:00; Sat–Sun 10:00–18:30",
+   "access": "Takeaway sandwiches"
+  },
+  "pick_leyeshi": {
+   "en": "Le Ye Shi (strawberry mochi waffle)",
+   "zh": "樂野食 草莓麻糬鬆餅",
+   "type": "food",
+   "area": "Ximending 西門町",
+   "lat": 25.0446668,
+   "lng": 121.5077062,
+   "address": "5F, 37, Sec. 2, Wuchang St · 武昌街二段37號5樓",
+   "mrt": "ximen",
+   "hours": "Mon–Wed 11:00–20:30; Thu 12:00–20:30; Fri 11:00–21:30; Sat–Sun 10:00–21:30",
+   "access": "5F; lift reported (2022), recheck",
+   "verify": true
+  },
+  "pick_meatup": {
+   "en": "Meat Up, Ximen store",
+   "zh": "Meat Up 覓晌 台北西門店",
+   "type": "food",
+   "area": "Ximending 西門町",
+   "lat": 25.0446517,
+   "lng": 121.5076793,
+   "address": "6F, 37, Sec. 2, Wuchang St · 武昌街二段37號6樓",
+   "mrt": "ximen",
+   "hours": "Mon–Fri 11:30–21:00; Sat–Sun 10:30–21:00",
+   "access": "6F, recheck lift. Ground-floor branch in Zhongshan 中山: 中山北路二段84巷6號1樓",
+   "verify": true
+  },
+  "pick_island": {
+   "en": "ISLAND Buffet, Grand Hilai Taipei",
+   "zh": "島語 台北漢來店",
+   "type": "food",
+   "area": "Nangang 南港",
+   "lat": 25.0580491,
+   "lng": 121.6193417,
+   "address": "2F, 168 Jingmao 1st Rd · 經貿一路168號2樓",
+   "mrt": "nangang_ex",
+   "hours": "Mon–Fri lunch 11:30–14:30, dinner 17:30–21:00",
+   "access": "Book ahead; ~6 min walk from the MRT"
+  },
+  "snoopy101": {
+   "en": "Taipei 101 Snoopy Christmas lights",
+   "zh": "台北101 史努比《夢想樂章》耶誕燈飾",
+   "type": "sight",
+   "area": "Xinyi / Taipei 101 信義",
+   "lat": 25.0336,
+   "lng": 121.5648,
+   "address": "Outside Taipei 101 mall, Xinyi Rd side · 信義路五段7號",
+   "mrt": "taipei101",
+   "hours": "Until 2 Mar 2027",
+   "access": "Outdoor, free; best after dark"
+  },
+  "south44": {
+   "en": "44 South Military Village",
+   "zh": "四四南村",
+   "type": "sight",
+   "area": "Xinyi / Taipei 101 信義",
+   "lat": 25.0315454,
+   "lng": 121.5618806,
+   "address": "Songqin St · 松勤街",
+   "mrt": "taipei101",
+   "hours": "Opens 09:00; closed day to check",
+   "verify": true
+  },
+  "pick_baiyulou": {
+   "en": "Bai Yu Lou Classic Taiwanese",
+   "zh": "白玉樓經典台菜 統一時代店",
+   "type": "food",
+   "area": "Xinyi / Taipei 101 信義",
+   "lat": 25.0408461,
+   "lng": 121.5653963,
+   "address": "7F, 8, Sec. 5, Zhongxiao E. Rd · 忠孝東路五段8號7樓",
+   "mrt": "cityhall",
+   "hours": "Mon–Fri 11:30–15:00, 17:30–21:00; Sat–Sun 11:00–15:30, 17:00–21:00",
+   "access": "In a department store"
+  },
+  "pick_taro": {
+   "en": "Taro Dessert (torched mochi ice cream)",
+   "zh": "芋芋甜點舖 炙燒麻糬冰淇淋",
+   "type": "food",
+   "area": "Da'an / Gongguan 大安・公館",
+   "lat": 25.0191114,
+   "lng": 121.5333061,
+   "address": "5, Ln. 76, Sec. 3, Xinsheng S. Rd · 新生南路三段76巷5號",
+   "mrt": "taipower",
+   "hours": "Daily 12:00–20:00",
+   "access": "Taxi easier (~10 min walk from MRT)"
+  },
+  "pick_breaday": {
+   "en": "BREADAY (bread + Fuglen coffee)",
+   "zh": "BREADAY 麵包喝咖啡",
+   "type": "food",
+   "area": "Da'an / Gongguan 大安・公館",
+   "lat": 25.0256879,
+   "lng": 121.5360392,
+   "address": "18-9, Sec. 2, Heping E. Rd · 和平東路二段18之9號",
+   "mrt": "taipower",
+   "hours": "Daily 10:00–18:30",
+   "access": "Take a taxi (~1 km from MRT)"
+  },
+  "sanxia_douhua": {
+   "en": "Shan Quan Shui Tofu Pudding",
+   "zh": "山泉水手工豆花店",
+   "type": "food",
+   "area": "Sanxia 三峽",
+   "lat": 24.9349304,
+   "lng": 121.372879,
+   "address": "149 Minsheng St · 三峽區民生街149號",
+   "hours": "Daily 09:00–22:00"
   },
   "npm": {
    "en": "National Palace Museum",
@@ -1553,6 +2085,9 @@
    "rain_backup": "Arrival evening only; skip the stroll if wet.",
    "mrt": "Hotel station Shandao Temple 善導寺: Exit 6 (2 escalators, hotel side); fallback Exit 3 (lift, across Zhongxiao E. Rd); avoid 2, 5",
    "near_hotel": [
+    "px_mart",
+    "saved32",
+    "saved27",
     "shandao_temple",
     "huashan1914",
     "qidong",
@@ -1947,6 +2482,9 @@
    "rain_backup": "Option: van at 10:30 with luggage → Gloria Outlets (near the airport) → airport by 14:30.",
    "mrt": "Not needed (taxi to lunch, van to airport). Hotel station Shandao Temple Exit 6 (escalators) or Exit 3 (lift)",
    "near_hotel": [
+    "px_mart",
+    "saved32",
+    "saved27",
     "shandao_temple",
     "huashan1914",
     "qidong",
@@ -2136,7 +2674,8 @@
      "text": "Meet in lobby → Klook 88273 private car, English-speaking driver",
      "place": "hotel",
      "kind": "travel",
-     "transport": "Private car (5- or 9-seater), ~40 min"
+     "transport": "Private car (5- or 9-seater), ~40 min",
+     "note": "MRT alt: Shandao Temple 善導寺 Exit 6 → Blue Line 板南線 to Dingpu 頂埔 → Sanying Line 三鶯線 (open since 30 Jun 2026) to Ceramics Old Street 陶瓷老街 (LB09), ~2 min walk to the old street. Sanxia 三峽 (LB06) is ~15 min walk from Sanxia Old Street: take a taxi. Lift/escalator exits on this line not checked yet"
     },
     {
      "time": "09:45",
@@ -2163,10 +2702,17 @@
     },
     {
      "time": "13:45",
-     "text": "Sanxia Zushi Temple + Sanxia Old Street, tea break",
+     "text": "Sanxia Zushi Temple + Sanxia Old Street (croissants 金牛角)",
      "place": "zushi_temple",
      "kind": "visit",
      "transport": "Car ~15 min"
+    },
+    {
+     "time": "14:45",
+     "text": "Seated break: tofu pudding",
+     "place": "sanxia_douhua",
+     "kind": "rest",
+     "transport": "Short car ride"
     },
     {
      "time": "15:30",
@@ -2192,8 +2738,8 @@
  ],
  "ideas": {
   "food_picks": {
-   "title": "Your food picks",
-   "title_zh": "美食口袋名單",
+   "title": "Your picks",
+   "title_zh": "口袋名單",
    "by_area": [
     {
      "area": "Dadaocheng 大稻埕",
@@ -2203,19 +2749,55 @@
       "pick_daifuku",
       "pick_gongwan",
       "pick_laoabei",
-      "pick_wagashi"
+      "pick_wagashi",
+      "pick_daifuku22",
+      "pick_wanjiafu"
      ],
      "day": "2027-01-04"
     },
     {
      "area": "Zhongshan 中山",
      "places": [
-      "pick_galerie"
+      "pick_galerie",
+      "pick_haoa",
+      "pick_huoshi",
+      "pick_waku",
+      "pick_hrc"
      ],
      "day": "2027-01-06"
+    },
+    {
+     "area": "Ximending 西門町",
+     "places": [
+      "pick_leyeshi",
+      "pick_meatup"
+     ],
+     "day": "2027-01-06"
+    },
+    {
+     "area": "Nangang 南港",
+     "places": [
+      "pick_island"
+     ],
+     "day": "2027-01-07"
+    },
+    {
+     "area": "Xinyi / Taipei 101 信義",
+     "places": [
+      "snoopy101",
+      "south44",
+      "pick_baiyulou"
+     ]
+    },
+    {
+     "area": "Da'an / Gongguan 大安・公館",
+     "places": [
+      "pick_taro",
+      "pick_breaday"
+     ]
     }
    ],
-   "note": "From your list (22 Nov). 'Tokyo Restaurant' heading had no places yet."
+   "note": "From your lists (22 Nov and 24 Dec). Hours from Google Maps and venue pages, 24 Dec. ⚠ = check before you go."
   },
   "not_chosen": [
    {
@@ -2634,7 +3216,7 @@
    "name": "Dimple Cafe 酒窩咖啡館 台北忠孝",
    "en": "Dimple Cafe",
    "zh": "酒窩咖啡館台北忠孝",
-   "note": "",
+   "note": "10:30–17:00",
    "list": "Taiwan",
    "lat": 25.043902,
    "lng": 121.5261477,
@@ -2911,6 +3493,7 @@
   "02 Itinerary/itinerary-confirmed-261122.md",
   "Taipei Metro open data (exits 2026-09-02, lifts 2026-08-30)",
   "OpenStreetMap Nominatim geocoding (261122)",
-  "Google Maps saved lists (261122)"
+  "Google Maps saved lists (261122)",
+  "Trip notes 261224 (Taiwan part); hours: Google Maps + hilai-foods.com, 261224"
  ]
 }

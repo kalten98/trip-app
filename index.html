@@ -557,10 +557,20 @@
   function savedNear(areas, limit) {
     return T.saved_places.filter(function (s) { return s.in_trip && areas.indexOf(s.area) >= 0; }).slice(0, limit || 99);
   }
+  // Hours, access and lift/escalator exits for a listed place
+  function pickInfo(p) {
+    var out = [], st = p.mrt && T.stations[p.mrt];
+    if (p.hours) out.push(p.hours);
+    if (p.access) out.push(p.access);
+    if (st) out.push("MRT: " + st.en + " " + st.zh + " Exit " + st.recommended.slice(0, 2).join(" / "));
+    if (p.verify) out.push("⚠ Check before you go");
+    return out;
+  }
   function pickRow(s, from) {
     var d = from ? '<span class="badge b-info">' + fmtDist(dist(from, s)) + '</span>' : "";
     return '<div class="pick"><div class="grow">' + (s.en ? '<div class="en">' + esc(s.en) + '</div>' : '') + (s.zh ? '<div class="zh">' + esc(s.zh) + '</div>' : '') +
-      (s.note ? '<div class="small" style="color:var(--accent)">Your note: ' + esc(s.note) + '</div>' : '') + '</div>' + d +
+      (s.note ? '<div class="small" style="color:var(--accent)">Your note: ' + esc(s.note) + '</div>' : '') +
+      (s.info || []).map(function (x) { return '<div class="small muted">' + esc(x) + '</div>'; }).join("") + '</div>' + d +
       '<a class="iconbtn" aria-label="Go" href="' + gmaps(s) + '" target="_blank" rel="noopener">' + ICON.go + '</a></div>';
   }
 
@@ -703,13 +713,13 @@
     html += '<section class="section dayhead"><div class="small muted" style="font-weight:700">' + esc(d.dow) + ' ' + dayLabel(d).dd + ' Jan 2027</div><h2>' + esc(d.title) + '</h2><div class="zh">' + esc(d.title_zh || "") + '</div>' + wxCard(d) + notesHtml(d) + '</section>';
     html += timelineHtml(d);
     var fp = d.swapped ? [] : foodPicksFor(d.date);
-    if (fp.length) html += '<details class="picks card section" open><summary>' + ICON.meal + 'Your food picks here (' + fp.length + ')</summary>' +
-      fp.map(function (id) { var p = place(id); return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, note: p.access || "" }, null); }).join("") + '</details>';
+    if (fp.length) html += '<details class="picks card section" open><summary>' + ICON.meal + 'Your picks here (' + fp.length + ')</summary>' +
+      fp.map(function (id) { var p = place(id); return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, info: pickInfo(p) }, null); }).join("") + '</details>';
     var picks = savedNear(d.areas || [], 30);
     if (picks.length) html += '<details class="picks card section"><summary>' + ICON.star + 'Your saved places in this area (' + picks.length + ')</summary>' +
       picks.map(function (s) { return pickRow(s, null); }).join("") + '</details>';
     if (d.near_hotel) html += '<details class="picks card section"><summary>' + ICON.hotel + 'Near the hotel (' + d.near_hotel.length + ')</summary>' +
-      d.near_hotel.map(function (id) { var p = place(id); return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, note: "" }, place("hotel")); }).join("") + '</details>';
+      d.near_hotel.map(function (id) { var p = place(id); return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, info: p.saved ? (p.note ? [p.note] : []) : pickInfo(p) }, place("hotel")); }).join("") + '</details>';
     $("view").innerHTML = html + '<div style="height:16px"></div>';
   }
   function overviewHtml() {
@@ -731,7 +741,7 @@
       '<div style="flex:1;min-width:0"><div class="t">' + esc(s.title) + '</div><div class="s zh">' + esc(s.title_zh || "") + '</div><div class="s">' + esc(sub) + '</div></div></summary>' +
       '<div class="actions"><button class="btn primary" data-swap="' + esc(s.id) + '">' + ICON.swap + 'Swap into a day</button></div>' + timelineHtml(s) + '</details>';
   }
-  var IDEA_CATS = [["all", "Overview"], ["spare", "Spare days"], ["trips", "Day trips"], ["food", "Food picks"], ["saved", "Saved"], ["no", "Not chosen"]];
+  var IDEA_CATS = [["all", "Overview"], ["spare", "Spare days"], ["trips", "Day trips"], ["food", "Your picks"], ["saved", "Saved"], ["no", "Not chosen"]];
   function ideasHtml() {
     var c = state.ideaCat, show = function (k) { return c === "all" || c === k; };
     var html = '<div class="crow">' + IDEA_CATS.map(function (x) { return '<button class="cp ' + (c === x[0] ? "on" : "") + '" data-icat="' + x[0] + '">' + (x[0] === "all" ? ICON.menu : "") + x[1] + '</button>'; }).join("") + '</div>';
@@ -744,8 +754,8 @@
     }).join("") + '</section>';
     var fp = (T.ideas || {}).food_picks;
     if (fp && show("food")) html += '<section class="section"><h2>' + esc(fp.title) + ' <span class="zh">' + esc(fp.title_zh) + '</span></h2>' + fp.by_area.map(function (g) {
-      return '<div class="card" style="margin-bottom:10px"><div class="kind k-meal">' + ICON.meal + esc(g.area) + ' · ' + (+g.day.slice(8)) + ' Jan</div>' +
-        g.places.map(function (id) { var p = place(id); return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, note: (p.access || "") + (p.verify ? " ⚠ check" : "") }, null); }).join("") + '</div>';
+      return '<div class="card" style="margin-bottom:10px"><div class="kind k-meal">' + ICON.meal + esc(g.area) + ' · ' + (g.day ? (+g.day.slice(8)) + ' Jan' : 'any day') + '</div>' +
+        g.places.map(function (id) { var p = place(id); return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, info: pickInfo(p) }, null); }).join("") + '</div>';
     }).join("") + '<div class="small muted">' + esc(fp.note || "") + '</div></section>';
     if (show("saved")) {
       var groups = {};
@@ -958,10 +968,10 @@
         '<div class="actions"><button class="btn primary" data-unlock="bookings">' + ICON.lock + 'Unlock</button></div><div class="small muted" style="margin-top:8px">The code is remembered on this phone. Booking details are loaded from the private trip folder, never stored in the public app.</div></div>');
       var groups = {}, order = [];
       AUTH.bookings.forEach(function (r) { if (!groups[r.card]) { groups[r.card] = []; order.push(r.card); } groups[r.card].push(r); });
-      var title = { group: "Group booking", flight_out: "Flight out", flight_back: "Flight back", hotel: "Hotel", transfer_sg: "Airport van · Singapore 新加坡機場接送", transfer_in: "Airport van · 3 Jan Taoyuan → hotel 機場接機", transfer_out: "Airport van · 8 Jan hotel → Taoyuan 機場送機" };
+      var title = { group: "Group booking", flight_out: "Flight out", flight_back: "Flight back", hotel: "Hotel", insurance: "Travel insurance 旅遊保險", transfer_sg: "Airport van · Singapore 新加坡機場接送", transfer_in: "Airport van · 3 Jan Taoyuan → hotel 機場接機", transfer_out: "Airport van · 8 Jan hotel → Taoyuan 機場送機" };
       return infoSheet("Bookings 訂單", order.map(function (c) {
         var rows = groups[c], files = rows.filter(function (r) { return r.file; });
-        return '<div class="card" style="margin-bottom:10px"><div class="kind k-' + (c === "hotel" ? "hotel" : c === "group" ? "meal" : "flight") + '">' + (c === "hotel" ? ICON.hotel : c === "group" ? ICON.doc : ICON.flight) + esc(title[c] || c) + '</div>' +
+        return '<div class="card" style="margin-bottom:10px"><div class="kind k-' + (c === "hotel" ? "hotel" : c === "group" ? "meal" : "flight") + '">' + (c === "hotel" ? ICON.hotel : c === "group" || c === "insurance" ? ICON.doc : ICON.flight) + esc(title[c] || c) + '</div>' +
           rows.map(function (r) { return '<div class="bk"><div><div class="small muted">' + esc(r.label) + '</div><div class="v">' + esc(r.value) + '</div></div>' +
             '<button class="iconbtn" data-copy="' + esc(String(r.value).replace(/^(PNR|E-ticket|Hotel confirmation)\s*/, "")) + '" aria-label="Copy">⧉</button></div>'; }).join("") +
           files.map(function (r) { return '<div class="actions"><button class="btn primary" data-file="' + esc(r.file.id) + '" data-ftype="' + esc(r.file.type) + '">' + ICON.doc + 'View full ' + (/pdf/.test(r.file.type) ? "PDF" : "image") + '</button></div><div id="f_' + esc(r.file.id) + '"></div>'; }).join("") + '</div>';
