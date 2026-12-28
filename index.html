@@ -968,7 +968,7 @@
         '<div class="actions"><button class="btn primary" data-unlock="bookings">' + ICON.lock + 'Unlock</button></div><div class="small muted" style="margin-top:8px">The code is remembered on this phone. Booking details are loaded from the private trip folder, never stored in the public app.</div></div>');
       var groups = {}, order = [];
       AUTH.bookings.forEach(function (r) { if (!groups[r.card]) { groups[r.card] = []; order.push(r.card); } groups[r.card].push(r); });
-      var title = { group: "Group booking", flight_out: "Flight out", flight_back: "Flight back", hotel: "Hotel", insurance: "Travel insurance 旅遊保險", transfer_sg: "Airport van · Singapore 新加坡機場接送", transfer_in: "Airport van · 3 Jan Taoyuan → hotel 機場接機", transfer_out: "Airport van · 8 Jan hotel → Taoyuan 機場送機" };
+      var title = { group: "Group booking", flight_out: "Flight out", flight_back: "Flight back", hotel: "Hotel", insurance: "Travel insurance 旅遊保險", car_tue: "Private car · 5 Jan Yangmingshan 陽明山包車", transfer_sg: "Airport van · Singapore 新加坡機場接送", transfer_in: "Airport van · 3 Jan Taoyuan → hotel 機場接機", transfer_out: "Airport van · 8 Jan hotel → Taoyuan 機場送機" };
       return infoSheet("Bookings 訂單", order.map(function (c) {
         var rows = groups[c], files = rows.filter(function (r) { return r.file; });
         return '<div class="card" style="margin-bottom:10px"><div class="kind k-' + (c === "hotel" ? "hotel" : c === "group" ? "meal" : "flight") + '">' + (c === "hotel" ? ICON.hotel : c === "group" || c === "insurance" ? ICON.doc : ICON.flight) + esc(title[c] || c) + '</div>' +

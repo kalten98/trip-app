@@ -1903,6 +1903,122 @@
    "address": "149 Minsheng St · 三峽區民生街149號",
    "hours": "Daily 09:00–22:00"
   },
+  "erziping": {
+   "en": "Erziping Visitor Station (forest + ponds)",
+   "zh": "二子坪遊客服務站",
+   "type": "sight",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1860713,
+   "lng": 121.5251949,
+   "address": "Yangmingshan National Park · 陽明山國家公園",
+   "access": "Flat accessible trail, 1.8 km one way (~35 min slow walk); turn back any time. Accessible toilet and water at the entrance; station lends wheelchairs",
+   "note": "Fog is common after noon, so go first. Visitor stations close on the last Monday of the month"
+  },
+  "shanmulin": {
+   "en": "Shanmulin Restaurant (shared Chinese dishes)",
+   "zh": "杉木林餐廳",
+   "type": "food",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.177703,
+   "lng": 121.530908,
+   "address": "55-12 Zhuzihu Rd, Beitou · 北投區竹子湖路55-12號",
+   "hours": "~10:30–18:00; closed Thu",
+   "access": "Parking beside the restaurant; steps not checked",
+   "note": "Tel +886 2 2861 7159",
+   "verify": true
+  },
+  "qingcaiyuan": {
+   "en": "Qingcaiyuan (chicken + mountain vegetables)",
+   "zh": "青菜園",
+   "type": "food",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1773517,
+   "lng": 121.5311581,
+   "address": "55-11 Zhuzihu Rd, Beitou · 北投區竹子湖路55-11號",
+   "access": "Next door to Shanmulin; small car park",
+   "note": "Tuesday opening to confirm",
+   "verify": true
+  },
+  "sung_chu_yuan": {
+   "en": "Sung Chu Yuan (Michelin Bib Gourmand chicken)",
+   "zh": "松竹園",
+   "type": "food",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1398837,
+   "lng": 121.5678068,
+   "address": "546 Yonggong Rd, Shilin · 士林區永公路546號",
+   "hours": "Mon–Wed 11:30–16:00, 17:00–20:00",
+   "access": "Large car park; steps not checked",
+   "note": "Tel +886 2 2861 6261",
+   "verify": true
+  },
+  "qingtiangang": {
+   "en": "Qingtiangang Visitor Station (grassland)",
+   "zh": "擎天崗遊客服務站",
+   "type": "sight",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1672459,
+   "lng": 121.5742188,
+   "address": "Yangmingshan National Park · 陽明山國家公園",
+   "access": "Gentle paved path: 3–5 min to the grassland view. Skip the loop trail (steps)",
+   "note": "Open and windy; keep away from the buffalo"
+  },
+  "white_house": {
+   "en": "Yang Ming Caf'e (White House)",
+   "zh": "白房子",
+   "type": "food",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1391412,
+   "lng": 121.5460612,
+   "address": "Former US military housing · 美軍宿舍群",
+   "access": "Ground floor; ramp at the entrance",
+   "note": "Pour-over coffee, fruit tea, apple pie. Tel +886 2 2861 1777; hours to confirm",
+   "verify": true
+  },
+  "yannick": {
+   "en": "Yannick (cake shop, former Dream Village)",
+   "zh": "亞尼克 陽明山 (原夢想村)",
+   "type": "food",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1374974,
+   "lng": 121.5436967,
+   "address": "Former US military housing · 美軍宿舍群",
+   "access": "Wide entrance, easy drop-off",
+   "note": "Cream roll, lemon pie, strawberry pie. Tel +886 2 2862 6997; hours to confirm",
+   "verify": true
+  },
+  "qianshan_park": {
+   "en": "Qianshan Park",
+   "zh": "前山公園",
+   "type": "sight",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1512863,
+   "lng": 121.5483774,
+   "address": "Yangmingshan · 陽明山",
+   "note": "Rain or fog backup"
+  },
+  "sulfur_valley": {
+   "en": "Sulfur Valley",
+   "zh": "硫磺谷",
+   "type": "sight",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.1435677,
+   "lng": 121.521203,
+   "address": "Quanyuan Rd, Beitou · 北投區泉源路",
+   "hours": "Closed Mon",
+   "note": "Rain or fog backup"
+  },
+  "brick_yard": {
+   "en": "Brick Yard 33 1/3",
+   "zh": "美軍俱樂部 Brick Yard 33 1/3",
+   "type": "sight",
+   "area": "Yangmingshan 陽明山",
+   "lat": 25.135525,
+   "lng": 121.5434171,
+   "address": "Yangmingshan · 陽明山",
+   "note": "Rain or fog backup; hours to confirm",
+   "verify": true
+  },
   "npm": {
    "en": "National Palace Museum",
    "zh": "國立故宮博物院",
@@ -2179,10 +2295,99 @@
   {
    "date": "2027-01-05",
    "dow": "Tue",
+   "title": "Day trip: Yangmingshan",
+   "title_zh": "陽明山一日遊",
+   "areas": [
+    "Yangmingshan 陽明山"
+   ],
+   "breakfast": {
+    "main": "hotel",
+    "b1": "fuhang",
+    "b2": "saved03",
+    "note": "Hotel breakfast included"
+   },
+   "items": [
+    {
+     "time": "09:00",
+     "text": "Klook private car from the hotel lobby: be there by 08:50",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "7-seater Alphard, 8 hours (09:00–17:00), ~45 min to Erziping",
+     "note": "Mandarin-speaking driver (translation device). Show the voucher in Bookings. Mountain surcharge in cash to the driver: TWD 300 or 800, amount to confirm"
+    },
+    {
+     "time": "09:45",
+     "text": "Erziping forest trail and ponds (to ~11:15)",
+     "place": "erziping",
+     "kind": "visit",
+     "transport": "Via Yangde Blvd 仰德大道 and Balaka Hwy 巴拉卡公路",
+     "note": "Morning first: fog is common after noon"
+    },
+    {
+     "time": "11:45",
+     "text": "Lunch at Zhuzihu 竹子湖 (to ~13:15)",
+     "place": "shanmulin",
+     "kind": "meal",
+     "transport": "Car ~10–15 min",
+     "meal": {
+      "main": "shanmulin",
+      "b1": "qingcaiyuan",
+      "b2": "sung_chu_yuan",
+      "note": "Call ahead for a table"
+     }
+    },
+    {
+     "time": "13:45",
+     "text": "Qingtiangang grassland, Mt Qixing 七星山 view and buffalo (to ~14:45)",
+     "place": "qingtiangang",
+     "kind": "visit",
+     "transport": "Car ~20–25 min"
+    },
+    {
+     "time": "15:15",
+     "text": "Afternoon tea in the old US military houses 美軍宿舍群 (to ~16:15)",
+     "place": "white_house",
+     "kind": "meal",
+     "transport": "Car ~20 min",
+     "meal": {
+      "main": "white_house",
+      "b1": "yannick",
+      "b2": "brick_yard",
+      "note": "White House is first choice, Yannick second. Brick Yard is a fallback: check it serves drinks that day"
+     }
+    },
+    {
+     "time": "16:15",
+     "text": "Drive down Yangde Blvd 仰德大道; rest at the hotel",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "Car ~45 min; back by 17:00",
+     "note": "After 17:00 overtime is TWD 500 per 30 min"
+    },
+    {
+     "time": "18:00",
+     "text": "Dinner (no booking; arrive early)",
+     "place": "shuang_yue",
+     "kind": "meal",
+     "transport": "Taxi ~5 min",
+     "meal": {
+      "main": "shuang_yue",
+      "b1": "dtf_xinyi",
+      "b2": "kitchen12"
+     }
+    }
+   ],
+   "rain_backup": "Rain or thick fog: skip Erziping and Qingtiangang. Go to Ideas → Spare days → Yangmingshan rain plan (Sulfur Valley 硫磺谷, Qianshan Park 前山公園, Brick Yard 33 1/3) and swap it into Tue 5. Same car, same lunch and tea.",
+   "mrt": "Not used (private car)."
+  },
+  {
+   "date": "2027-01-06",
+   "dow": "Wed",
    "title": "Day trip: Old Caoling Tunnel (Fulong)",
    "title_zh": "舊草嶺隧道一日遊",
    "areas": [
-    "Fulong / Old Caoling Tunnel 福隆・舊草嶺"
+    "Fulong / Old Caoling Tunnel 福隆・舊草嶺",
+    "Ximending 西門町"
    ],
    "breakfast": {
     "main": "hotel",
@@ -2254,104 +2459,20 @@
     },
     {
      "time": "18:00",
-     "text": "Dinner (no booking; arrive early)",
-     "place": "shuang_yue",
-     "kind": "meal",
-     "transport": "Taxi ~5 min",
-     "meal": {
-      "main": "shuang_yue",
-      "b1": "dtf_xinyi",
-      "b2": "kitchen12"
-     }
-    }
-   ],
-   "rain_backup": "Tunnel is covered, but the north-east coast is windy and wet in January. In heavy rain or strong wind, swap with an Ideas day trip (Yingge + Sanxia, indoor museum) or spare day S2.",
-   "mrt": "Not used (private car)."
-  },
-  {
-   "date": "2027-01-06",
-   "dow": "Wed",
-   "title": "Zhongshan → Ximending",
-   "title_zh": "中山・西門町",
-   "areas": [
-    "Zhongshan 中山",
-    "Ximending 西門町"
-   ],
-   "breakfast": {
-    "main": "hotel",
-    "b1": "fuhang",
-    "b2": "saved03",
-    "note": "Fuhang suggested this morning (10:30 start): one person queues from ~06:30"
-   },
-   "items": [
-    {
-     "time": "10:30",
-     "text": "Meet in lobby",
-     "place": "hotel",
-     "kind": "travel",
-     "transport": "Taxi ~10 min"
-    },
-    {
-     "time": "10:45",
-     "text": "Zhongshan lanes + Eslite Spectrum Nanxi 5F bookstore",
-     "place": "eslite_nanxi",
-     "kind": "visit",
-     "transport": "Taxi ~10 min · MRT alt: Shandao Temple 善導寺 Exit 6 → Zhongshan 中山 Exit 6/4/5 (lift) or 1 (escalators)"
-    },
-    {
-     "time": "12:30",
-     "text": "Lunch in Zhongshan",
-     "place": "shin_yeh_nanxi",
-     "kind": "meal",
-     "meal": {
-      "main": "shin_yeh_nanxi",
-      "b1": "dtf_nanxi",
-      "b2": "eslite_nanxi"
-     }
-    },
-    {
-     "time": "14:00",
-     "text": "Red House + Rainbow Six photo stop",
-     "place": "red_house",
-     "kind": "visit",
-     "transport": "Taxi ~10 min · MRT alt: Zhongshan 中山 Exit 6/4 (lift) → Ximen 西門 Exit 6/4 (lift)"
-    },
-    {
-     "time": "14:45",
-     "text": "Wan Nian Building (4F models/anime)",
-     "place": "wannian",
-     "kind": "visit",
-     "transport": "Short walk"
-    },
-    {
-     "time": "15:45",
-     "text": "Seated break: Lost and Found café",
-     "place": "lost_and_found",
-     "kind": "rest",
-     "transport": "Short walk"
-    },
-    {
-     "time": "17:00",
      "text": "Dinner (book)",
      "place": "mala_ximen",
      "kind": "meal",
+     "transport": "Taxi ~10 min",
      "meal": {
       "main": "mala_ximen",
       "b1": "mongkok_hotpot",
       "b2": "diaomin",
       "note": "Mild soup options available"
      }
-    },
-    {
-     "time": "19:00",
-     "text": "Optional late snack: Cheng Wei Zhen (cash) → taxi back",
-     "place": "cheng_wei_zhen",
-     "kind": "visit",
-     "transport": "Taxi ~10 min"
     }
    ],
-   "rain_backup": "All main stops indoor or covered; Eslite Spectrum Ximen (3F) as an extra indoor stop.",
-   "mrt": "Taxi is the plan. MRT alt: Zhongshan 中山 Exit 6/4/5 (lift) or 1 (escalators); Ximen 西門 Exit 6/4 (lift); avoid Zhongshan 2/3, Ximen 2/5"
+   "rain_backup": "Tunnel is covered, but the north-east coast is windy and wet in January. In heavy rain or strong wind, swap with an Ideas day (Zhongshan → Ximending, mostly indoor; or Yingge + Sanxia) or spare day S2.",
+   "mrt": "Not used by day (private car). Dinner: taxi is the plan; MRT alt: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Ximen 西門 Exit 6/4 (lift); avoid Ximen 2/5"
   },
   {
    "date": "2027-01-07",
@@ -2621,6 +2742,89 @@
    ]
   },
   {
+   "id": "S5",
+   "title": "Yangmingshan rain plan (same car as Tue)",
+   "title_zh": "陽明山雨天備案",
+   "closed": "Sulfur Valley: Mon",
+   "swap_into": [
+    "2027-01-05"
+   ],
+   "areas": [
+    "Yangmingshan 陽明山"
+   ],
+   "items": [
+    {
+     "time": "09:00",
+     "text": "Klook private car from the hotel lobby: be there by 08:50",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "7-seater Alphard, 8 hours (09:00–17:00)"
+    },
+    {
+     "time": "09:45",
+     "text": "Sulfur Valley, short look",
+     "place": "sulfur_valley",
+     "kind": "visit",
+     "note": "Morning times are a suggestion; tell the driver about the change"
+    },
+    {
+     "time": "10:45",
+     "text": "Qianshan Park",
+     "place": "qianshan_park",
+     "kind": "visit"
+    },
+    {
+     "time": "11:45",
+     "text": "Lunch at Zhuzihu 竹子湖",
+     "place": "shanmulin",
+     "kind": "meal",
+     "meal": {
+      "main": "shanmulin",
+      "b1": "qingcaiyuan",
+      "b2": "sung_chu_yuan",
+      "note": "Call ahead for a table"
+     }
+    },
+    {
+     "time": "13:45",
+     "text": "Brick Yard 33 1/3",
+     "place": "brick_yard",
+     "kind": "visit"
+    },
+    {
+     "time": "15:15",
+     "text": "Afternoon tea (to ~16:15)",
+     "place": "white_house",
+     "kind": "meal",
+     "meal": {
+      "main": "white_house",
+      "b1": "yannick",
+      "b2": "brick_yard",
+      "note": "White House is first choice, Yannick second. Brick Yard is a fallback: check it serves drinks that day"
+     }
+    },
+    {
+     "time": "16:15",
+     "text": "Drive down; rest at the hotel",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "Back by 17:00"
+    },
+    {
+     "time": "18:00",
+     "text": "Dinner (no booking; arrive early)",
+     "place": "shuang_yue",
+     "kind": "meal",
+     "transport": "Taxi ~5 min",
+     "meal": {
+      "main": "shuang_yue",
+      "b1": "dtf_xinyi",
+      "b2": "kitchen12"
+     }
+    }
+   ]
+  },
+  {
    "id": "S4",
    "title": "Taipei Zoo Penguin Walk (only if a date is announced) + Maokong",
    "title_zh": "動物園企鵝走路趣・貓空纜車",
@@ -2662,6 +2866,90 @@
   }
  ],
  "idea_daytrips": [
+  {
+   "id": "IZ",
+   "title": "Zhongshan → Ximending (was Wed)",
+   "title_zh": "中山・西門町",
+   "why": "Moved to Ideas 28 Dec (Old Caoling Tunnel moved to Wed)",
+   "closed": "Red House 西門紅樓: Mon",
+   "swap_into": [
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "areas": [
+    "Zhongshan 中山",
+    "Ximending 西門町"
+   ],
+   "items": [
+    {
+     "time": "10:30",
+     "text": "Meet in lobby",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Taxi ~10 min"
+    },
+    {
+     "time": "10:45",
+     "text": "Zhongshan lanes + Eslite Spectrum Nanxi 5F bookstore",
+     "place": "eslite_nanxi",
+     "kind": "visit",
+     "transport": "Taxi ~10 min · MRT alt: Shandao Temple 善導寺 Exit 6 → Zhongshan 中山 Exit 6/4/5 (lift) or 1 (escalators)"
+    },
+    {
+     "time": "12:30",
+     "text": "Lunch in Zhongshan",
+     "place": "shin_yeh_nanxi",
+     "kind": "meal",
+     "meal": {
+      "main": "shin_yeh_nanxi",
+      "b1": "dtf_nanxi",
+      "b2": "eslite_nanxi"
+     }
+    },
+    {
+     "time": "14:00",
+     "text": "Red House + Rainbow Six photo stop",
+     "place": "red_house",
+     "kind": "visit",
+     "transport": "Taxi ~10 min · MRT alt: Zhongshan 中山 Exit 6/4 (lift) → Ximen 西門 Exit 6/4 (lift)"
+    },
+    {
+     "time": "14:45",
+     "text": "Wan Nian Building (4F models/anime)",
+     "place": "wannian",
+     "kind": "visit",
+     "transport": "Short walk"
+    },
+    {
+     "time": "15:45",
+     "text": "Seated break: Lost and Found café",
+     "place": "lost_and_found",
+     "kind": "rest",
+     "transport": "Short walk"
+    },
+    {
+     "time": "17:00",
+     "text": "Dinner (book)",
+     "place": "mala_ximen",
+     "kind": "meal",
+     "meal": {
+      "main": "mala_ximen",
+      "b1": "mongkok_hotpot",
+      "b2": "diaomin",
+      "note": "Mild soup options available"
+     }
+    },
+    {
+     "time": "19:00",
+     "text": "Optional late snack: Cheng Wei Zhen (cash) → taxi back",
+     "place": "cheng_wei_zhen",
+     "kind": "visit",
+     "transport": "Taxi ~10 min"
+    }
+   ],
+   "rain_backup": "All main stops indoor or covered; Eslite Spectrum Ximen (3F) as an extra indoor stop.",
+   "mrt": "Taxi is the plan. MRT alt: Zhongshan 中山 Exit 6/4/5 (lift) or 1 (escalators); Ximen 西門 Exit 6/4 (lift); avoid Zhongshan 2/3, Ximen 2/5"
+  },
   {
    "id": "IY",
    "title": "Yingge + Sanxia (was Tue)",
@@ -2763,8 +3051,7 @@
       "pick_huoshi",
       "pick_waku",
       "pick_hrc"
-     ],
-     "day": "2027-01-06"
+     ]
     },
     {
      "area": "Ximending 西門町",
@@ -2825,7 +3112,7 @@
     "why": "Standing only"
    },
    {
-    "what": "Beitou / Yangmingshan, North Coast, Tamsui",
+    "what": "Beitou hot springs, North Coast, Tamsui",
     "why": "Visited before"
    },
    {
@@ -3477,13 +3764,15 @@
   }
  ],
  "to_book": [
+  "Klook private car, Tue 5 Jan 09:00, Yangmingshan 陽明山 (7-seater, 8 h) — booked. Ask the operator (in Bookings): mountain surcharge TWD 300 or 800, and that the 09:45 first stop is fine",
+  "Lunch Tue 5 Jan 11:45, 4 pax: call Shanmulin 杉木林餐廳 +886 2 2861 7159",
   "Airport van 機場接送 Taiwan (Klook) — both booked and confirmed 25 Nov: 3 Jan Taoyuan 桃園機場 → hotel; 8 Jan 13:30 hotel → Taoyuan T2. Ask the 3 Jan operator to confirm the meeting point (voucher says Terminal 1 Gates 21–22; SQ878 lands at Terminal 2). Driver details arrive 3 h–1 day before; turn on 'allow others to add me as a friend' in the messaging app",
   "Airport van Singapore (Kelvin): 3 Jan ~08:00 home → Changi T3; 8 Jan Changi → home after SQ879 lands 22:20 — booked; correct his message (3 Jan is a Sunday; return is 8 Jan 2027, not 2026)",
-  "Klook 88273 private car, Tue 5 Jan, Old Caoling Tunnel 舊草嶺隧道: English-speaking driver, 5-seater ~S$211 or 9-seater ~S$262 + Gongliao 貢寮 surcharge TWD 1,000 (TWD 1,600 if Dali 大里/Toucheng 頭城); confirm 8 h is enough",
+  "Klook 88273 private car, Wed 6 Jan 08:45, Old Caoling Tunnel 舊草嶺隧道: English-speaking driver, 5-seater ~S$211 or 9-seater ~S$262 + Gongliao 貢寮 surcharge TWD 1,000 (TWD 1,600 if Dali 大里/Toucheng 頭城); confirm 8 h is enough",
   "Electric tuk-tuks 嘟嘟車 at Fulong 福隆 (2 × 3-seat, ~NT$700 / 1.5 h each): pay on the day; check weekday walking rule and 08:30–17:00 hours",
-  "Aodi 澳底 seafood lunch Tue 5 Jan 12:15: book Chi Fan Kan Hai 吃飯看海 window table, 4 pax",
+  "Aodi 澳底 seafood lunch Wed 6 Jan 12:15: book Chi Fan Kan Hai 吃飯看海 window table, 4 pax",
   "Kao Chi 高記: Mon 4 Jan dinner",
-  "Mala Hotpot 馬辣 (Ximen 西門店): Wed 6 Jan 17:00, 4 pax",
+  "Mala Hotpot 馬辣 (Ximen 西門店): Wed 6 Jan 18:00, 4 pax",
   "Confirm hours: Di Wang Shibu 帝王食補 (Shimao 世貿店), Formosa Chang 鬍鬚張 (Huashan 華山店)",
   "Confirm lifts/stairs: Wan Nian Building 萬年大樓, Mala Hotpot 馬辣 2F, Fuhang Soy Milk 阜杭豆漿 2F",
   "Check escalator direction at 1-escalator MRT exits (direction not in open data)",
