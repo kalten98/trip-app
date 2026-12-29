@@ -3125,6 +3125,12 @@
    }
   ]
  },
+ "want_to_go": [
+  "px_mart",
+  "saved32",
+  "saved27",
+  "pick_hrc"
+ ],
  "saved_places": [
   {
    "id": "saved01",
