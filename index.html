@@ -147,6 +147,7 @@
   .iconbtn { width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: #fff; display: grid; place-items: center; cursor: pointer; }
   .iconbtn svg { width: 20px; height: 20px; }
 
+  .b-want { background: #fde7ef; color: #b0124f; }
   details.picks { margin-top: 14px; }
   details.picks summary { list-style: none; cursor: pointer; font-weight: 800; font-size: 18px; display: flex; align-items: center; gap: 8px; }
   details.picks summary::-webkit-details-marker { display: none; }
@@ -566,11 +567,15 @@
     if (p.verify) out.push("⚠ Check before you go");
     return out;
   }
+  // "Want to go" marks: ids listed in trip.json want_to_go (matched by position, so every list shows the mark)
+  function wantPlaces() { return (T.want_to_go || []).map(place).filter(Boolean); }
+  function isWant(s) { return wantPlaces().some(function (w) { return w.lat === s.lat && w.lng === s.lng; }); }
+  function wantBadge(s) { return isWant(s) ? '<div style="margin-top:4px"><span class="badge b-want">♥ Want to go <span class="zh">想去</span></span></div>' : ""; }
   function pickRow(s, from) {
     var d = from ? '<span class="badge b-info">' + fmtDist(dist(from, s)) + '</span>' : "";
     return '<div class="pick"><div class="grow">' + (s.en ? '<div class="en">' + esc(s.en) + '</div>' : '') + (s.zh ? '<div class="zh">' + esc(s.zh) + '</div>' : '') +
       (s.note ? '<div class="small" style="color:var(--accent)">Your note: ' + esc(s.note) + '</div>' : '') +
-      (s.info || []).map(function (x) { return '<div class="small muted">' + esc(x) + '</div>'; }).join("") + '</div>' + d +
+      (s.info || []).map(function (x) { return '<div class="small muted">' + esc(x) + '</div>'; }).join("") + wantBadge(s) + '</div>' + d +
       '<a class="iconbtn" aria-label="Go" href="' + gmaps(s) + '" target="_blank" rel="noopener">' + ICON.go + '</a></div>';
   }
 
@@ -659,7 +664,7 @@
       '<div class="hscroll">' + (near.length ? near.map(function (x) {
         var s = x.s;
         return '<div class="card mini"><div class="t">' + esc(s.en || s.zh) + '</div>' + (s.en && s.zh ? '<div class="d zh">' + esc(s.zh) + '</div>' : '') +
-          '<div class="d">' + fmtDist(x.m) + (s.note ? ' · <span style="color:var(--accent)">' + esc(s.note) + '</span>' : '') + '</div>' +
+          '<div class="d">' + fmtDist(x.m) + (s.note ? ' · <span style="color:var(--accent)">' + esc(s.note) + '</span>' : '') + '</div>' + wantBadge(s) +
           '<div class="actions"><a class="btn" href="' + gmaps(s) + '" target="_blank" rel="noopener">' + ICON.go + 'Go</a></div></div>';
       }).join("") : '<div class="card mini"><div class="d">No saved places within 1.2 km.</div></div>') + '</div></section>';
 
@@ -741,11 +746,14 @@
       '<div style="flex:1;min-width:0"><div class="t">' + esc(s.title) + '</div><div class="s zh">' + esc(s.title_zh || "") + '</div><div class="s">' + esc(sub) + '</div></div></summary>' +
       '<div class="actions"><button class="btn primary" data-swap="' + esc(s.id) + '">' + ICON.swap + 'Swap into a day</button></div>' + timelineHtml(s) + '</details>';
   }
-  var IDEA_CATS = [["all", "Overview"], ["spare", "Spare days"], ["trips", "Day trips"], ["food", "Your picks"], ["saved", "Saved"], ["no", "Not chosen"]];
+  var IDEA_CATS = [["all", "Overview"], ["want", "Want to go"], ["spare", "Spare days"], ["trips", "Day trips"], ["food", "Your picks"], ["saved", "Saved"], ["no", "Not chosen"]];
   function ideasHtml() {
     var c = state.ideaCat, show = function (k) { return c === "all" || c === k; };
     var html = '<div class="crow">' + IDEA_CATS.map(function (x) { return '<button class="cp ' + (c === x[0] ? "on" : "") + '" data-icat="' + x[0] + '">' + (x[0] === "all" ? ICON.menu : "") + x[1] + '</button>'; }).join("") + '</div>';
     html += '<div class="small muted" style="margin-top:6px">Backups and things we discussed. Swap a spare day or day trip into the plan if the weather or plans change.</div>';
+    var want = wantPlaces();
+    if (want.length && show("want")) html += '<section class="section"><h2>Want to go <span class="zh">想去</span></h2><div class="card">' +
+      want.map(function (p) { return pickRow({ en: p.en, zh: p.zh, lat: p.lat, lng: p.lng, info: p.saved ? (p.note ? [p.note] : []) : pickInfo(p) }, null); }).join("") + '</div></section>';
     if (show("spare")) html += '<section class="section"><h2>Spare days <span class="zh">備用日</span></h2>' + T.spare_days.map(function (s) {
       return ideaCard(s, "t-violet", ICON.swap, "Closed: " + s.closed + " · swap into " + s.swap_into.map(function (x) { return +x.slice(8); }).join(", ") + " Jan");
     }).join("") + '</section>';
@@ -773,9 +781,9 @@
 
   var TYPE_COL = { sight: "#2f6fec", food: "#ff5a1f", shop: "#7b5cf0", hotel: "#141a26", transport: "#0e9f8a" };
   function renderMap() {
-    var chips = [["all", "All"], ["saved", "★ Saved"], ["mrt", "MRT exits"]].concat(T.days.map(function (d, i) { return ["d" + i, "Jan " + dayLabel(d).dd]; }));
+    var chips = [["all", "All"], ["want", "♥ Want to go"], ["saved", "★ Saved"], ["mrt", "MRT exits"]].concat(T.days.map(function (d, i) { return ["d" + i, "Jan " + dayLabel(d).dd]; }));
     $("view").innerHTML = '<div class="crow">' + chips.map(function (c) { return '<button class="cp ' + (state.mapFilter === c[0] ? "on" : "") + '" data-mapf="' + c[0] + '">' + c[1] + '</button>'; }).join("") + '</div>' +
-      '<div class="legend"><span><i style="background:#2f6fec"></i>Sight</span><span><i style="background:#ff5a1f"></i>Food</span><span><i style="background:#7b5cf0"></i>Shop</span><span><i style="background:#141a26"></i>Hotel</span><span><i style="background:#e8a100"></i>Saved</span><span><i style="background:#15803d;border-radius:3px"></i>MRT exit</span><span><i style="background:#e2456b"></i>Group log</span></div>' +
+      '<div class="legend"><span><i style="background:#2f6fec"></i>Sight</span><span><i style="background:#ff5a1f"></i>Food</span><span><i style="background:#7b5cf0"></i>Shop</span><span><i style="background:#141a26"></i>Hotel</span><span><i style="background:#e8a100"></i>Saved</span><span><i style="background:#15803d;border-radius:3px"></i>MRT exit</span><span><i style="background:#e2456b"></i>Group log</span><span><i style="background:#c2185b"></i>Want to go</span></div>' +
       '<div class="mapwrap"><div id="map"></div><button class="btn primary mapbtn" data-gps="map">' + ICON.log + 'Where am I?</button></div>';
     if (!window.L) { $("map").innerHTML = '<div class="loading">Map needs an internet connection.</div>'; return; }
     if (MAP) { MAP.remove(); MAP = null; }
@@ -796,7 +804,7 @@
       var d = dayView(+f.slice(1)); ids = {};
       d.items.forEach(function (it) { if (it.place) ids[it.place] = 1; ["main", "b1", "b2"].forEach(function (k) { if (it.meal && it.meal[k]) ids[it.meal[k]] = 1; }); });
     }
-    if (f !== "saved" && f !== "mrt") Object.keys(T.places).forEach(function (id) {
+    if (f !== "saved" && f !== "mrt" && f !== "want") Object.keys(T.places).forEach(function (id) {
       if (ids && !ids[id]) return;
       var p = place(id); if (!p || p.lat == null) return;
       add(p.lat, p.lng, TYPE_COL[p.type] || "#2f6fec", popup(p, id), id === "hotel" ? 10 : 8);
@@ -805,6 +813,7 @@
       if (!s2.in_trip && f === "all") return;
       add(s2.lat, s2.lng, "#e8a100", popup({ en: s2.en, zh: s2.zh, lat: s2.lat, lng: s2.lng, note: s2.note ? "Your note: " + s2.note : "" }), 6);
     });
+    if (f === "all" || f === "want") wantPlaces().forEach(function (p) { add(p.lat, p.lng, "#c2185b", popup(p, T.places[p.id] ? p.id : null), 9); });
     if (f === "mrt" || f === "all") Object.keys(T.stations).forEach(function (sid) {
       var st = T.stations[sid];
       st.exits.forEach(function (e) {
