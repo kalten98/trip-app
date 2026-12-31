@@ -1793,7 +1793,7 @@
    "address": "42-1 Minquan W. Rd · 民權西路42-1號",
    "mrt": "minquan_w",
    "hours": "Mon–Fri 08:00–19:00; Sat–Sun 10:00–18:30",
-   "access": "Takeaway sandwiches"
+   "access": "Takeaway sandwiches. Sources differ on opening time (08:00 or 10:00): call 02-2511-6823 to confirm"
   },
   "pick_leyeshi": {
    "en": "Le Ye Shi (strawberry mochi waffle)",
@@ -2551,8 +2551,28 @@
    },
    "items": [
     {
-     "time": "09:30",
-     "text": "Breakfast, pack, last shopping near the hotel",
+     "time": "09:00",
+     "text": "Breakfast; bags mostly packed",
+     "place": "hotel",
+     "kind": "rest"
+    },
+    {
+     "time": "09:45",
+     "text": "Leave for Hung Rui Chen Sandwich 洪瑞珍 (1–2 people go; the rest pack and rest at the hotel)",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "MRT ~25–30 min each way (est.), leave by 09:25: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line to Taipei Main Station 台北車站 → Red Line → Minquan W. Rd 民權西路 Exit 7 (escalators) or 10 (lift); avoid 8, 9 · Taxi (our pick) ~10–15 min (est.)"
+    },
+    {
+     "time": "10:00",
+     "text": "Buy sandwiches to take away; start back by 10:20, turn back by 10:30 at the latest. Call 02-2511-6823 first to confirm opening time (sources say 08:00 or 10:00)",
+     "place": "pick_hrc",
+     "kind": "visit",
+     "transport": "Back: MRT Minquan W. Rd 民權西路 Exit 7/10 → Shandao Temple 善導寺 Exit 6/3 · Taxi (our pick): show 忠孝東路一段31號"
+    },
+    {
+     "time": "10:40",
+     "text": "Back at the hotel; ask the hotel to keep the sandwiches cold until 13:15. Eat them before landing in Singapore",
      "place": "hotel",
      "kind": "rest"
     },
@@ -2601,7 +2621,7 @@
     }
    ],
    "rain_backup": "Option: van at 10:30 with luggage → Gloria Outlets (near the airport) → airport by 14:30.",
-   "mrt": "Not needed (taxi to lunch, van to airport). Hotel station Shandao Temple Exit 6 (escalators) or Exit 3 (lift)",
+   "mrt": "Taxi is the plan. MRT alt for the sandwich shop: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Minquan W. Rd 民權西路 Exit 7 (escalators) or 10 (lift); avoid Minquan W. Rd 8, 9",
    "near_hotel": [
     "px_mart",
     "saved32",
