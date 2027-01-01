@@ -1050,6 +1050,72 @@
      "ok": true
     }
    ]
+  },
+  "ceramics_st": {
+   "en": "Ceramics Old Street",
+   "zh": "陶瓷老街",
+   "code": "LB09",
+   "recommended": [
+    "1",
+    "2"
+   ],
+   "avoid": [],
+   "note": "Sanying Line 三鶯線. Exit 1 (lift + escalator) for the old street; map points show the station, not each exit",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "鶯歌陶瓷老街",
+     "no": "1",
+     "lat": 24.952578,
+     "lng": 121.349486,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "三號公園",
+     "no": "2",
+     "lat": 24.952578,
+     "lng": 121.349486,
+     "ok": true
+    }
+   ]
+  },
+  "sanxia_st": {
+   "en": "Sanxia",
+   "zh": "三峽",
+   "code": "LB06",
+   "recommended": [
+    "1",
+    "2"
+   ],
+   "avoid": [],
+   "note": "Sanying Line 三鶯線. Both exits have lift + escalator; 13–18 min walk to the old street, so take a taxi. Map points show the station, not each exit",
+   "exits": [
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "國慶路",
+     "no": "1",
+     "lat": 24.939323,
+     "lng": 121.376066,
+     "ok": true
+    },
+    {
+     "stairs": 1,
+     "escalators": 1,
+     "lift": true,
+     "where_zh": "國慶路三樹路口、國家教育研究院",
+     "no": "2",
+     "lat": 24.939323,
+     "lng": 121.376066,
+     "ok": true
+    }
+   ]
   }
  },
  "places": {
@@ -1229,16 +1295,16 @@
    "zh_missing": "Western restaurant; no Chinese name found"
   },
   "kao_chi": {
-   "en": "Kao Chi (Shanghainese)",
-   "zh": "高記",
+   "en": "Kao Chi, Xinsheng (Shanghainese)",
+   "zh": "高記 新生店",
    "type": "food",
    "area": "Da'an / Dongmen 大安",
-   "lat": 25.0334,
-   "lng": 121.5297,
-   "address": "Yongkang St · 永康街",
+   "lat": 25.0341743,
+   "lng": 121.532983,
+   "address": "167, Sec. 1, Xinsheng S. Rd · 新生南路一段167號",
    "mrt": "dongmen",
-   "note": "Book; address to confirm",
-   "verify": true
+   "note": "Moved from Yongkang St 永康街. Book: +886 2 2325 7839",
+   "hours": "Mon–Fri 10:00–21:30; Sat–Sun from 08:30"
   },
   "dtf_xinyi": {
    "en": "Din Tai Fung, Xinyi Road",
@@ -1259,9 +1325,8 @@
    "lat": 24.94923,
    "lng": 121.3521,
    "address": "200 Wenhua Rd, Yingge · 鶯歌區文化路200號",
-   "hours": "09:30–17:00; closed Mon (or 1st Mon) — check",
-   "access": "Lifts",
-   "verify": true
+   "hours": "09:30–17:00; closed 1st Mon of the month (closed Mon 4 Jan)",
+   "access": "Lifts"
   },
   "yingge_old_street": {
    "en": "Yingge Old Street",
@@ -1271,7 +1336,8 @@
    "lat": 24.95257,
    "lng": 121.34952,
    "address": "Jianshanpu Rd · 尖山埔路",
-   "access": "Pedestrian street; pottery shops; optional seated pottery class"
+   "access": "Pedestrian street; pottery shops; optional seated pottery class",
+   "mrt": "ceramics_st"
   },
   "fugui_taoyuan": {
    "en": "Fu Gui Tao Yuan",
@@ -1280,21 +1346,25 @@
    "area": "Yingge 鶯歌",
    "lat": 24.9526,
    "lng": 121.3497,
-   "address": "Yingge Old Street area · 鶯歌老街",
+   "address": "96-98 Chongqing St, Yingge · 鶯歌區重慶街96-98號",
    "access": "2F restaurant; lift to confirm",
-   "verify": true
+   "verify": true,
+   "mrt": "ceramics_st",
+   "hours": "From 11:00; closed Tue"
   },
   "chajia": {
-   "en": "Cha Jia Shi Tang",
-   "zh": "茶家食堂",
+   "en": "Teaday (Cha Jia Shi Tang)",
+   "zh": "喝茶天 茶家食堂",
    "type": "food",
    "area": "Yingge 鶯歌",
-   "lat": 24.953,
-   "lng": 121.35,
-   "address": "2F, 62 Chongqing St, Yingge · 重慶街62號2樓",
-   "hours": "10:00–20:00",
-   "access": "Stairs to 2F — check",
-   "verify": true
+   "lat": 24.9517985,
+   "lng": 121.3496689,
+   "address": "B1, 62-1 Chongqing St, Yingge · 鶯歌區重慶街62-1號B1",
+   "hours": "Mon–Fri 11:00–18:45",
+   "access": "Basement: stairs from the shop, or the side-lane door at basement level. Ask about steps when booking +886 2 2678 2782",
+   "verify": true,
+   "mrt": "ceramics_st",
+   "note": "90-minute table limit"
   },
   "apo_sushi": {
    "en": "A-Po Sushi",
@@ -1314,7 +1384,9 @@
    "area": "Sanxia 三峽",
    "lat": 24.93392,
    "lng": 121.37018,
-   "address": "1 Changfu St, Sanxia · 長福街1號"
+   "address": "1 Changfu St, Sanxia · 長福街1號",
+   "hours": "05:00–22:00",
+   "access": "1 min from the old street entrance"
   },
   "sanxia_old_street": {
    "en": "Sanxia Old Street",
@@ -1324,7 +1396,9 @@
    "lat": 24.93134,
    "lng": 121.36835,
    "address": "Minquan St · 民權街",
-   "note": "Try the golden croissant 金牛角"
+   "note": "Try the golden croissant 金牛角",
+   "hours": "Most shops 11:00–17:00 on weekdays",
+   "access": "Flat paved street, ~250 m"
   },
   "zhongshan_lanes": {
    "en": "Zhongshan lanes (Chifeng St)",
@@ -1901,7 +1975,9 @@
    "lat": 24.9349304,
    "lng": 121.372879,
    "address": "149 Minsheng St · 三峽區民生街149號",
-   "hours": "Daily 09:00–22:00"
+   "hours": "09:00–22:00; closed Tue",
+   "access": "Few seats, may queue",
+   "mrt": "sanxia_st"
   },
   "erziping": {
    "en": "Erziping Visitor Station (forest + ponds)",
@@ -2133,6 +2209,29 @@
    "address": "Zhinan Rd · 指南路三段",
    "mrt": "zoo",
    "mrt_via": "Gondola ~20–30 min from Taipei Zoo MRT"
+  },
+  "yingge_guangdian": {
+   "en": "Yingge Guangdian Art Centre",
+   "zh": "鶯歌光點美學館",
+   "type": "sight",
+   "area": "Yingge 鶯歌",
+   "lat": 24.9518684,
+   "lng": 121.3487068,
+   "address": "18 Taoci St, Yingge · 鶯歌區陶瓷街18號",
+   "mrt": "ceramics_st",
+   "hours": "10:00–19:00; open Mon 4 Jan (closed Tue 5 and 19 Jan)",
+   "access": "Indoor craft shops and free exhibitions; step-free design, ask for the lift"
+  },
+  "zheng_douhua": {
+   "en": "Zheng Ji Tofu Pudding",
+   "zh": "鄭記傳統豆花",
+   "type": "food",
+   "area": "Sanxia 三峽",
+   "lat": 24.93134,
+   "lng": 121.36835,
+   "address": "82 Minquan St, Sanxia · 三峽區民權街82號",
+   "hours": "10:00–18:00; closed Tue",
+   "note": "On the old street; map point shows the street"
   }
  },
  "days": [
@@ -2215,11 +2314,11 @@
   {
    "date": "2027-01-04",
    "dow": "Mon",
-   "title": "Old Taipei: Dadaocheng + Huashan",
-   "title_zh": "大稻埕・華山",
+   "title": "Yingge ceramics + Sanxia Old Street",
+   "title_zh": "鶯歌・三峽",
    "areas": [
-    "Dadaocheng 大稻埕",
-    "Hotel / Shandao Temple 善導寺"
+    "Yingge 鶯歌",
+    "Sanxia 三峽"
    ],
    "breakfast": {
     "main": "hotel",
@@ -2229,58 +2328,75 @@
    },
    "items": [
     {
-     "time": "09:30",
-     "text": "Meet in lobby",
+     "time": "09:15",
+     "text": "Meet in lobby → MRT to Yingge",
      "place": "hotel",
      "kind": "travel",
-     "transport": "Taxi ~10 min"
+     "transport": "MRT ~70 min: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line 板南線 to Dingpu 頂埔 → change inside the station → Sanying Line 三鶯線 → Ceramics Old Street 陶瓷老街 (LB09) Exit 1 (lift + escalator) · Taxi ~40 min",
+     "note": "Board a Blue Line train that shows Dingpu 頂埔; some trains end earlier"
     },
     {
-     "time": "09:45",
-     "text": "Ri Xing Type Foundry (avoid 12:00–13:30 break)",
-     "place": "rixing",
+     "time": "10:30",
+     "text": "Yingge Guangdian Art Centre: craft shops and free exhibitions",
+     "place": "yingge_guangdian",
      "kind": "visit",
-     "transport": "Taxi ~10 min · MRT alt: Shandao Temple 善導寺 Exit 6 → Beimen 北門 Exit 2/3 (lift + escalators)"
+     "transport": "Walk ~2–4 min from Exit 1"
     },
     {
-     "time": "10:45",
-     "text": "Dihua Street short loop + Xiahai City God Temple",
-     "place": "xiahai",
+     "time": "11:00",
+     "text": "Yingge Old Street pottery shops",
+     "place": "yingge_old_street",
      "kind": "visit",
-     "transport": "Taxi ~5 min · MRT alt: Beimen 北門 Exit 2/3 → Daqiaotou 大橋頭 Exit 1 (lift)"
+     "transport": "Short walk"
     },
     {
-     "time": "12:00",
-     "text": "Lunch in Dadaocheng",
-     "place": "rice_house",
+     "time": "11:45",
+     "text": "Lunch: tea-inspired Chinese dishes (book)",
+     "place": "chajia",
      "kind": "meal",
+     "transport": "Short walk",
      "meal": {
-      "main": "rice_house",
-      "b1": "oriental_guizhou",
-      "b2": "elementi",
-      "note": "Casual extra: Cisheng Temple 慈聖宮 seating"
+      "main": "chajia",
+      "b1": "fugui_taoyuan",
+      "b2": "apo_sushi",
+      "note": "Book Teaday: +886 2 2678 2782. 90-minute table limit. A-Po Sushi is further away: take a taxi"
      }
     },
     {
-     "time": "13:30",
-     "text": "Rest at the hotel",
-     "place": "hotel",
+     "time": "13:15",
+     "text": "Sanxia Zushi Temple",
+     "place": "zushi_temple",
+     "kind": "visit",
+     "transport": "Taxi ~15 min · MRT alt: Ceramics Old Street 陶瓷老街 Exit 1 → Sanxia 三峽 (LB06) Exit 1/2 (lift), then taxi"
+    },
+    {
+     "time": "14:00",
+     "text": "Sanxia Old Street: red-brick arcades and golden croissants 金牛角",
+     "place": "sanxia_old_street",
+     "kind": "visit",
+     "transport": "Walk ~1 min"
+    },
+    {
+     "time": "15:00",
+     "text": "Seated break: tofu pudding",
+     "place": "sanxia_douhua",
      "kind": "rest",
-     "transport": "Taxi ~15 min"
+     "transport": "Walk ~5 min or taxi",
+     "note": "Few seats and often a queue. If full: Zheng Ji 鄭記傳統豆花, 82 Minquan St, on the old street"
     },
     {
      "time": "15:30",
-     "text": "Huashan 1914 Creative Park",
-     "place": "huashan1914",
-     "kind": "visit",
-     "transport": "Walk 5–10 min or taxi · MRT alt: Shandao Temple 善導寺 Exit 6 → Zhongxiao Xinsheng 忠孝新生 Exit 2 (lift)"
+     "text": "Back to the hotel; rest",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "MRT ~60 min: taxi to Sanxia 三峽 (LB06) Exit 1/2 (lift) → Dingpu 頂埔 → Blue Line 板南線 → Shandao Temple 善導寺 Exit 6/3 · Taxi all the way ~40–50 min (easier if tired)"
     },
     {
      "time": "18:00",
-     "text": "Dinner",
+     "text": "Dinner (book)",
      "place": "kao_chi",
      "kind": "meal",
-     "transport": "Taxi ~5 min (taxi recommended) · MRT alt: Zhongxiao Xinsheng 忠孝新生 Exit 2 → Dongmen 東門 Exit 5 (escalator) / 8 (lift)",
+     "transport": "Taxi ~10 min",
      "meal": {
       "main": "kao_chi",
       "b1": "dtf_xinyi",
@@ -2288,9 +2404,9 @@
      }
     }
    ],
-   "rain_backup": "Skip Dihua Street 迪化街; Ri Xing 日星鑄字行 (indoor) then straight to Huashan 華山's indoor halls.",
-   "why": "Red House 西門紅樓, Palace Museum 故宮, Maokong 貓空 and likely Yingge museum 鶯歌陶瓷博物館 are closed on Mondays.",
-   "mrt": "Taxi is the plan. MRT alt: Beimen 北門 Exit 2/3 (Ri Xing); Daqiaotou 大橋頭 Exit 1 (Dihua St); Zhongxiao Xinsheng 忠孝新生 Exit 2 (Huashan); Dongmen 東門 Exit 5/8 (dinner)"
+   "rain_backup": "Stay longer in the Guangdian Art Centre 鶯歌光點 (indoor) and take taxis; Sanxia Old Street 三峽老街 has covered arcades. Or swap in spare day S6 (Old Taipei) or S2 (Xpark).",
+   "why": "Yingge Ceramics Museum 鶯歌陶瓷博物館 is closed today (first Monday). Guangdian, Teaday and the tofu pudding shop open on Mondays.",
+   "mrt": "Shandao Temple 善導寺 Exit 6/3 → Dingpu 頂埔 → Ceramics Old Street 陶瓷老街 (LB09) Exit 1 (lift). Back from Sanxia 三峽 (LB06) Exit 1/2 (lift). Dinner by taxi"
   },
   {
    "date": "2027-01-05",
@@ -2471,7 +2587,7 @@
      }
     }
    ],
-   "rain_backup": "Tunnel is covered, but the north-east coast is windy and wet in January. In heavy rain or strong wind, swap with an Ideas day (Zhongshan → Ximending, mostly indoor; or Yingge + Sanxia) or spare day S2.",
+   "rain_backup": "Tunnel is covered, but the north-east coast is windy and wet in January. In heavy rain or strong wind, swap with an Ideas day (Zhongshan → Ximending, mostly indoor) or spare day S2 or S6.",
    "mrt": "Not used by day (private car). Dinner: taxi is the plan; MRT alt: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Ximen 西門 Exit 6/4 (lift); avoid Ximen 2/5"
   },
   {
@@ -2636,6 +2752,84 @@
   }
  ],
  "spare_days": [
+  {
+   "id": "S6",
+   "title": "Old Taipei: Dadaocheng + Huashan (was Mon 4)",
+   "title_zh": "大稻埕・華山",
+   "closed": "Ri Xing 日星鑄字行: Sun",
+   "swap_into": [
+    "2027-01-04",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "areas": [
+    "Dadaocheng 大稻埕",
+    "Hotel / Shandao Temple 善導寺"
+   ],
+   "items": [
+    {
+     "time": "09:30",
+     "text": "Meet in lobby",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Taxi ~10 min"
+    },
+    {
+     "time": "09:45",
+     "text": "Ri Xing Type Foundry (avoid 12:00–13:30 break)",
+     "place": "rixing",
+     "kind": "visit",
+     "transport": "Taxi ~10 min · MRT alt: Shandao Temple 善導寺 Exit 6 → Beimen 北門 Exit 2/3 (lift + escalators)"
+    },
+    {
+     "time": "10:45",
+     "text": "Dihua Street short loop + Xiahai City God Temple",
+     "place": "xiahai",
+     "kind": "visit",
+     "transport": "Taxi ~5 min · MRT alt: Beimen 北門 Exit 2/3 → Daqiaotou 大橋頭 Exit 1 (lift)"
+    },
+    {
+     "time": "12:00",
+     "text": "Lunch in Dadaocheng",
+     "place": "rice_house",
+     "kind": "meal",
+     "meal": {
+      "main": "rice_house",
+      "b1": "oriental_guizhou",
+      "b2": "elementi",
+      "note": "Casual extra: Cisheng Temple 慈聖宮 seating"
+     }
+    },
+    {
+     "time": "13:30",
+     "text": "Rest at the hotel",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "Taxi ~15 min"
+    },
+    {
+     "time": "15:30",
+     "text": "Huashan 1914 Creative Park",
+     "place": "huashan1914",
+     "kind": "visit",
+     "transport": "Walk 5–10 min or taxi · MRT alt: Shandao Temple 善導寺 Exit 6 → Zhongxiao Xinsheng 忠孝新生 Exit 2 (lift)"
+    },
+    {
+     "time": "18:00",
+     "text": "Dinner",
+     "place": "kao_chi",
+     "kind": "meal",
+     "transport": "Taxi ~5 min (taxi recommended) · MRT alt: Zhongxiao Xinsheng 忠孝新生 Exit 2 → Dongmen 東門 Exit 5 (escalator) / 8 (lift)",
+     "meal": {
+      "main": "kao_chi",
+      "b1": "dtf_xinyi",
+      "b2": "huashan1914"
+     }
+    }
+   ],
+   "rain_backup": "Skip Dihua Street 迪化街; Ri Xing 日星鑄字行 (indoor) then straight to Huashan 華山's indoor halls.",
+   "mrt": "Taxi is the plan. MRT alt: Beimen 北門 Exit 2/3 (Ri Xing); Daqiaotou 大橋頭 Exit 1 (Dihua St); Zhongxiao Xinsheng 忠孝新生 Exit 2 (Huashan); Dongmen 東門 Exit 5/8 (dinner)"
+  },
   {
    "id": "S1",
    "title": "National Palace Museum + Shilin Official Residence",
@@ -2969,79 +3163,6 @@
    ],
    "rain_backup": "All main stops indoor or covered; Eslite Spectrum Ximen (3F) as an extra indoor stop.",
    "mrt": "Taxi is the plan. MRT alt: Zhongshan 中山 Exit 6/4/5 (lift) or 1 (escalators); Ximen 西門 Exit 6/4 (lift); avoid Zhongshan 2/3, Ximen 2/5"
-  },
-  {
-   "id": "IY",
-   "title": "Yingge + Sanxia (was Tue)",
-   "title_zh": "鶯歌・三峽一日遊",
-   "why": "Moved to Ideas 261122 (Old Caoling Tunnel chosen for Tue)",
-   "closed": "Yingge museum: Mon (or 1st Mon)",
-   "items": [
-    {
-     "time": "09:00",
-     "text": "Meet in lobby → Klook 88273 private car, English-speaking driver",
-     "place": "hotel",
-     "kind": "travel",
-     "transport": "Private car (5- or 9-seater), ~40 min",
-     "note": "MRT alt: Shandao Temple 善導寺 Exit 6 → Blue Line 板南線 to Dingpu 頂埔 → Sanying Line 三鶯線 (open since 30 Jun 2026) to Ceramics Old Street 陶瓷老街 (LB09), ~2 min walk to the old street. Sanxia 三峽 (LB06) is ~15 min walk from Sanxia Old Street: take a taxi. Lift/escalator exits on this line not checked yet"
-    },
-    {
-     "time": "09:45",
-     "text": "Yingge Ceramics Museum",
-     "place": "yingge_museum",
-     "kind": "visit"
-    },
-    {
-     "time": "11:15",
-     "text": "Yingge Old Street pottery shops; optional seated pottery class",
-     "place": "yingge_old_street",
-     "kind": "visit"
-    },
-    {
-     "time": "12:30",
-     "text": "Lunch in Yingge",
-     "place": "fugui_taoyuan",
-     "kind": "meal",
-     "meal": {
-      "main": "fugui_taoyuan",
-      "b1": "chajia",
-      "b2": "apo_sushi"
-     }
-    },
-    {
-     "time": "13:45",
-     "text": "Sanxia Zushi Temple + Sanxia Old Street (croissants 金牛角)",
-     "place": "zushi_temple",
-     "kind": "visit",
-     "transport": "Car ~15 min"
-    },
-    {
-     "time": "14:45",
-     "text": "Seated break: tofu pudding",
-     "place": "sanxia_douhua",
-     "kind": "rest",
-     "transport": "Short car ride"
-    },
-    {
-     "time": "15:30",
-     "text": "Drive back; rest at the hotel",
-     "place": "hotel",
-     "kind": "rest",
-     "transport": "Car ~40–50 min"
-    },
-    {
-     "time": "18:00",
-     "text": "Dinner (no booking; arrive early)",
-     "place": "shuang_yue",
-     "kind": "meal",
-     "transport": "Taxi ~5 min",
-     "meal": {
-      "main": "shuang_yue",
-      "b1": "dtf_xinyi",
-      "b2": "kitchen12"
-     }
-    }
-   ]
   }
  ],
  "ideas": {
@@ -3060,8 +3181,7 @@
       "pick_wagashi",
       "pick_daifuku22",
       "pick_wanjiafu"
-     ],
-     "day": "2027-01-04"
+     ]
     },
     {
      "area": "Zhongshan 中山",
@@ -3797,7 +3917,8 @@
   "Klook 88273 private car, Wed 6 Jan 08:45, Old Caoling Tunnel 舊草嶺隧道: English-speaking driver, 5-seater ~S$211 or 9-seater ~S$262 + Gongliao 貢寮 surcharge TWD 1,000 (TWD 1,600 if Dali 大里/Toucheng 頭城); confirm 8 h is enough",
   "Electric tuk-tuks 嘟嘟車 at Fulong 福隆 (2 × 3-seat, ~NT$700 / 1.5 h each): pay on the day; check weekday walking rule and 08:30–17:00 hours",
   "Aodi 澳底 seafood lunch Wed 6 Jan 12:15: book Chi Fan Kan Hai 吃飯看海 window table, 4 pax",
-  "Kao Chi 高記: Mon 4 Jan dinner",
+  "Teaday 喝茶天 茶家食堂 (Yingge 鶯歌): Mon 4 Jan 11:45 lunch, 4 pax: call +886 2 2678 2782 and ask if the side door has steps",
+  "Kao Chi 高記 (Xinsheng 新生店): Mon 4 Jan 18:00 dinner, 4 pax: call +886 2 2325 7839",
   "Mala Hotpot 馬辣 (Ximen 西門店): Wed 6 Jan 18:00, 4 pax",
   "Confirm hours: Di Wang Shibu 帝王食補 (Shimao 世貿店), Formosa Chang 鬍鬚張 (Huashan 華山店)",
   "Confirm lifts/stairs: Wan Nian Building 萬年大樓, Mala Hotpot 馬辣 2F, Fuhang Soy Milk 阜杭豆漿 2F",
@@ -3809,6 +3930,7 @@
   "Taipei Metro open data (exits 2026-09-02, lifts 2026-08-30)",
   "OpenStreetMap Nominatim geocoding (261122)",
   "Google Maps saved lists (261122)",
-  "Trip notes 261224 (Taiwan part); hours: Google Maps + hilai-foods.com, 261224"
+  "Trip notes 261224 (Taiwan part); hours: Google Maps + hilai-foods.com, 261224",
+  "Yingge + Sanxia day (1 Jan 2027): venue hours from CNA, Google Maps and Sanxia shop listings; Sanying Line exits from Wikipedia"
  ]
 }
