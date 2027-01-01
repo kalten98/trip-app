@@ -2478,7 +2478,7 @@
     },
     {
      "time": "15:15",
-     "text": "Afternoon tea in the old US military houses 美軍宿舍群 (to ~16:15)",
+     "text": "Afternoon tea in the old US military houses 美軍宿舍群 (to ~16:00)",
      "place": "white_house",
      "kind": "meal",
      "transport": "Car ~20 min",
@@ -2490,16 +2490,16 @@
      }
     },
     {
-     "time": "16:15",
+     "time": "16:00",
      "text": "Drive down Yangde Blvd 仰德大道; rest at the hotel",
      "place": "hotel",
      "kind": "rest",
-     "transport": "Car ~45 min; back by 17:00",
+     "transport": "Car ~45 min; back ~16:45",
      "note": "After 17:00 overtime is TWD 500 per 30 min"
     },
     {
      "time": "18:00",
-     "text": "Dinner (no booking; arrive early)",
+     "text": "Proposed dinner, not fixed: Shuang Yue 雙月 (no booking; arrive early)",
      "place": "shuang_yue",
      "kind": "meal",
      "transport": "Taxi ~5 min",
@@ -3024,7 +3024,7 @@
     },
     {
      "time": "15:15",
-     "text": "Afternoon tea (to ~16:15)",
+     "text": "Afternoon tea (to ~16:00)",
      "place": "white_house",
      "kind": "meal",
      "meal": {
@@ -3035,15 +3035,15 @@
      }
     },
     {
-     "time": "16:15",
+     "time": "16:00",
      "text": "Drive down; rest at the hotel",
      "place": "hotel",
      "kind": "rest",
-     "transport": "Back by 17:00"
+     "transport": "Back ~16:45"
     },
     {
      "time": "18:00",
-     "text": "Dinner (no booking; arrive early)",
+     "text": "Proposed dinner, not fixed: Shuang Yue 雙月 (no booking; arrive early)",
      "place": "shuang_yue",
      "kind": "meal",
      "transport": "Taxi ~5 min",
