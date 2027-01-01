@@ -2331,18 +2331,32 @@
    "items": [
     {
      "time": "09:15",
-     "text": "Meet in lobby → MRT to Yingge",
+     "text": "Meet in lobby → Taipei Main Station 台北車站 for the train to Yingge",
      "place": "hotel",
      "kind": "travel",
-     "transport": "MRT ~70 min: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line 板南線 to Dingpu 頂埔 → change inside the station → Sanying Line 三鶯線 → Ceramics Old Street 陶瓷老街 (LB09) Exit 1 (lift + escalator) · Taxi ~40 min",
-     "note": "Board a Blue Line train that shows Dingpu 頂埔; some trains end earlier"
+     "transport": "Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line 板南線 one stop to Taipei Main Station 台北車站 · or a short taxi",
+     "note": "Other ways to Yingge:\n• MRT only, ~70 min: Blue Line to Dingpu 頂埔 (board a train that shows Dingpu; some end earlier) → change inside the station → Sanying Line 三鶯線 → Ceramics Old Street 陶瓷老街 (LB09) Exit 1 (lift + escalator)\n• Taxi all the way, ~40 min"
+    },
+    {
+     "time": "09:43",
+     "text": "Train: Taipei Main Station → Yingge 鶯歌 (local train 區間車 2173)",
+     "kind": "travel",
+     "transport": "Taiwan Railway 台鐵 · 27 min, arrives 10:10 · NT$46 each",
+     "note": "Missed it? Next trains: 10:04 (arrives 10:31) or 10:23 (arrives 10:50). Recheck the times before you travel"
+    },
+    {
+     "time": "10:10",
+     "text": "Arrive at Yingge railway station 鶯歌車站 → walk to Guangdian and the old street",
+     "kind": "travel",
+     "transport": "Front exit, Wenhua Rd 文化路 · walk ~10–15 min",
+     "note": "To walk less: change to the Sanying Line 三鶯線 at Yingge (~3 min, covered) and ride one stop to Ceramics Old Street 陶瓷老街 (LB09), Exit 1 (lift + escalator)"
     },
     {
      "time": "10:30",
      "text": "Yingge Guangdian Art Centre: craft shops and free exhibitions",
      "place": "yingge_guangdian",
      "kind": "visit",
-     "transport": "Walk ~2–4 min from Exit 1"
+     "transport": "From Yingge station: walk ~10–15 min · from Ceramics Old Street 陶瓷老街 Exit 1: walk ~2–4 min"
     },
     {
      "time": "11:00",
@@ -2391,7 +2405,8 @@
      "text": "Back to the hotel; rest",
      "place": "hotel",
      "kind": "rest",
-     "transport": "MRT ~60 min: taxi to Sanxia 三峽 (LB06) Exit 1/2 (lift) → Dingpu 頂埔 → Blue Line 板南線 → Shandao Temple 善導寺 Exit 6/3 · Taxi all the way ~40–50 min (easier if tired)"
+     "transport": "Taxi all the way ~40–50 min · no taxi? MRT or train, steps in the Plan tab",
+     "note": "No taxi? Walk ~10 min from the tofu pudding shop to Sanxia MRT 三峽 (LB06), Exit 1/2 (lift). Then:\n• A. MRT, 1 change (easier): Sanying Line 三鶯線 → Dingpu 頂埔 → Blue Line 板南線 → Shandao Temple 善導寺 Exit 6/3. Hotel ~16:45. About every 8 min\n• B. Train, 2 changes: Sanying Line → Yingge Station 鶯歌車站 (LB08) → 16:13 train → Taipei Main Station 16:42 → Blue Line one stop. Hotel ~17:00. Later trains 16:24 or 16:49\n• Walk too far? Bus 981: Sanxia Old Street 三峽老街(復興路) → Yingge railway station 鶯歌火車站, then the train. Check the waiting time; how often it runs is not confirmed\nWalking and hotel arrival times are estimates"
     },
     {
      "time": "18:00",
@@ -2408,7 +2423,7 @@
    ],
    "rain_backup": "Stay longer in the Guangdian Art Centre 鶯歌光點 (indoor) and take taxis; Sanxia Old Street 三峽老街 has covered arcades. Or swap in spare day S6 (Old Taipei) or S2 (Xpark).",
    "why": "Yingge Ceramics Museum 鶯歌陶瓷博物館 is closed today (first Monday). Guangdian, Teaday and the tofu pudding shop open on Mondays.",
-   "mrt": "Shandao Temple 善導寺 Exit 6/3 → Dingpu 頂埔 → Ceramics Old Street 陶瓷老街 (LB09) Exit 1 (lift). Back from Sanxia 三峽 (LB06) Exit 1/2 (lift). Dinner by taxi"
+   "mrt": "Going: Shandao Temple 善導寺 Exit 6/3 → Taipei Main Station 台北車站 → 09:43 train → Yingge 鶯歌 10:10. Back without a taxi: Sanxia 三峽 (LB06) Exit 1/2 (lift) → Dingpu 頂埔 → Shandao Temple. Dinner by taxi"
   },
   {
    "date": "2027-01-05",
