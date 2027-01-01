@@ -1307,15 +1307,17 @@
    "hours": "Mon–Fri 10:00–21:30; Sat–Sun from 08:30"
   },
   "dtf_xinyi": {
-   "en": "Din Tai Fung, Xinyi Road",
-   "zh": "鼎泰豐 信義店",
+   "en": "Din Tai Fung, Xinsheng",
+   "zh": "鼎泰豐 新生店",
    "type": "food",
    "area": "Da'an / Dongmen 大安",
-   "lat": 25.03352,
-   "lng": 121.5301,
-   "address": "194, Sec. 2, Xinyi Rd · 信義路二段194號",
+   "lat": 25.0338219,
+   "lng": 121.532162,
+   "address": "277, Sec. 2, Xinyi Rd · 信義路二段277號",
    "mrt": "dongmen",
-   "access": "Ticket queue; seated"
+   "access": "No bookings: take a queue number. Lift not confirmed: call 02-2395-2395",
+   "hours": "Mon–Fri 11:00–20:30; Sat–Sun 10:30–20:30",
+   "note": "Dine-in store, MRT Dongmen 東門 Exit 6. The Xinyi store 信義店 (194 Xinyi Rd) is takeaway only"
   },
   "yingge_museum": {
    "en": "Yingge Ceramics Museum",
@@ -2823,7 +2825,7 @@
     },
     {
      "time": "09:45",
-     "text": "Leave for Hung Rui Chen Sandwich 洪瑞珍 (1–2 people go; the rest pack and rest at the hotel)",
+     "text": "Leave for Hung Rui Chen Sandwich 洪瑞珍",
      "place": "hotel",
      "kind": "travel",
      "transport": "MRT ~25–30 min each way (est.), leave by 09:25: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line to Taipei Main Station 台北車站 → Red Line → Minquan W. Rd 民權西路 Exit 7 (escalators) or 10 (lift); avoid 8, 9 · Taxi (our pick) ~10–15 min (est.)"
@@ -2837,7 +2839,7 @@
     },
     {
      "time": "10:40",
-     "text": "Back at the hotel; ask the hotel to keep the sandwiches cold until 13:15. Eat them before landing in Singapore",
+     "text": "Back at the hotel. Eat the sandwiches before landing in Singapore",
      "place": "hotel",
      "kind": "rest"
     },
@@ -2849,7 +2851,7 @@
     },
     {
      "time": "11:15",
-     "text": "Lunch (arrive early to beat the queue)",
+     "text": "Proposed lunch, not fixed: Din Tai Fung 鼎泰豐, Xinsheng store (arrive early to beat the queue; leave by 12:50)",
      "place": "dtf_xinyi",
      "kind": "meal",
      "transport": "Taxi ~5 min",
@@ -2857,7 +2859,8 @@
       "main": "dtf_xinyi",
       "b1": "kao_chi",
       "b2": "kitchen12"
-     }
+     },
+     "note": "Or eat at the airport instead: options are under 14:30"
     },
     {
      "time": "13:30",
@@ -2870,7 +2873,8 @@
      "time": "14:30",
      "text": "Taoyuan T2 check-in (3 h before)",
      "place": "tpe_t2",
-     "kind": "travel"
+     "kind": "travel",
+     "note": "Lunch at the airport (if not eaten in town): check in first, then eat before immigration. Go in by about 16:00.\n• B2 food court: I-Mei 義美見學餐廳, beef noodles and braised pork rice\n• B2 food court: Fushan black ramen 富山黑拉麵\n• B2 food court: Song Han Guan 菘韓館, Korean\n• 4F: Shi Shen Pin Mian 仕紳品麵, chicken soup noodles\nAvoid the 5F ramen and pizza shops: they close around 15:00"
     },
     {
      "time": "17:35",
