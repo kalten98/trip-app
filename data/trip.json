@@ -1633,7 +1633,8 @@
    "lat": 25.01593,
    "lng": 121.94466,
    "address": "2 Fulong St, Gongliao · 貢寮區福隆街2號",
-   "note": "Private car drops at a rental shop near the station"
+   "note": "Tuk-tuk and bike rental shops are in front of the station",
+   "access": "Lift and ramp at the station"
   },
   "caoling_tunnel": {
    "en": "Old Caoling Tunnel",
@@ -1644,7 +1645,7 @@
    "lng": 121.95847,
    "address": "Gongliao, New Taipei · 新北市貢寮區",
    "hours": "Oct–May 08:30–17:00 (no entry after ~16:30)",
-   "access": "2.17 km, flat, covered. Walking allowed on weekdays only; electric 3-seat tuk-tuk 嘟嘟車 ~NT$700/1.5 h",
+   "access": "2.17 km, flat, covered, can be wet. Walking allowed on weekdays only; electric 3-seat tuk-tuk 嘟嘟車 ~NT$700/1.5 h",
    "verify": true
   },
   "shicheng": {
@@ -1666,7 +1667,8 @@
    "lng": 121.9225,
    "address": "3-2 Xianglan St, Gongliao · 貢寮區香蘭街3-2號",
    "access": "Book; ask for a window table",
-   "verify": true
+   "verify": true,
+   "hours": "11:00–19:00; closed Tue and Wed"
   },
   "aodi_maoqilai": {
    "en": "Mao Qi Lai Chi (Aodi seafood)",
@@ -1686,9 +1688,9 @@
    "area": "Fulong / Old Caoling Tunnel 福隆・舊草嶺",
    "lat": 25.0158,
    "lng": 121.945,
-   "address": "Near Fulong Station · 福隆車站旁",
-   "access": "Classic wooden-box bento; seating to confirm",
-   "verify": true
+   "address": "5 Fulong St, Gongliao · 貢寮區福隆街5號",
+   "access": "Indoor seats; second shop on the left from the station",
+   "hours": "Tue–Thu 09:00–18:00; closed Mon"
   },
   "dali_temple": {
    "en": "Dali Tiangong Temple (Caoling Qingyun Temple)",
@@ -2232,6 +2234,120 @@
    "address": "82 Minquan St, Sanxia · 三峽區民權街82號",
    "hours": "10:00–18:00; closed Tue",
    "note": "On the old street; map point shows the street"
+  },
+  "fuxin_bento": {
+   "en": "Fuxin Fulong Bento",
+   "zh": "福新福隆便當",
+   "type": "food",
+   "area": "Fulong / Old Caoling Tunnel 福隆・舊草嶺",
+   "lat": 25.016,
+   "lng": 121.9449,
+   "address": "4 Fulong St, Gongliao · 貢寮區福隆街4號",
+   "hours": "Daily 09:00–17:00",
+   "access": "Indoor seats; beside the station"
+  },
+  "sbux_fulong": {
+   "en": "Starbucks Fulong (sea view)",
+   "zh": "星巴克 福隆觀海門市",
+   "type": "food",
+   "area": "Fulong / Old Caoling Tunnel 福隆・舊草嶺",
+   "lat": 25.0191475,
+   "lng": 121.9449309,
+   "address": "41 Fulong St, Gongliao · 貢寮區福隆街41號",
+   "hours": "Weekdays 09:30–18:00",
+   "access": "Indoor seats, sea view; ~5–8 min walk from the station"
+  },
+  "shuanglian_market": {
+   "en": "Shuanglian Morning Market",
+   "zh": "雙連早市",
+   "type": "sight",
+   "area": "Zhongshan 中山",
+   "lat": 25.057825,
+   "lng": 121.520615,
+   "address": "Ln. 45, Minsheng W. Rd (from MRT Exit 2 to the temple) · 民生西路45巷",
+   "mrt": "shuanglian",
+   "hours": "Mornings, to ~13:00",
+   "access": "Open-air lane, crowded; map point is MRT Exit 2"
+  },
+  "wenchang_temple": {
+   "en": "Taipei Wenchang Temple",
+   "zh": "台北文昌宮",
+   "type": "sight",
+   "area": "Zhongshan 中山",
+   "lat": 25.0591946,
+   "lng": 121.5210089,
+   "address": "9, Ln. 45, Minsheng W. Rd · 民生西路45巷9號",
+   "mrt": "shuanglian",
+   "hours": "Daily 06:00–22:00"
+  },
+  "shuanglian_tangyuan": {
+   "en": "Shuanglian Sweet Soup and Mochi",
+   "zh": "雙連圓仔湯",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0574,
+   "lng": 121.519,
+   "address": "136 Minsheng W. Rd · 民生西路136號",
+   "mrt": "shuanglian",
+   "hours": "Tue–Sun 10:30–21:30; closed Mon",
+   "access": "Map point is approximate: use the address"
+  },
+  "mianxian_ding": {
+   "en": "Mian Xian Ding (thin noodles)",
+   "zh": "面線町",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0557548,
+   "lng": 121.5203544,
+   "address": "25, Ln. 49, Chifeng St · 赤峰街49巷25號",
+   "mrt": "zhongshan",
+   "hours": "11:30–19:30; closed Tue"
+  },
+  "have_a_seat": {
+   "en": "Have a Seat (Taiwanese set meals), Eslite 4F",
+   "zh": "食習 誠品南西4樓",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.05211,
+   "lng": 121.52065,
+   "address": "4F, 14 Nanjing W. Rd · 南京西路14號4樓",
+   "mrt": "zhongshan",
+   "hours": "Sun–Thu 11:00–21:30",
+   "access": "Mall lifts; book +886 2 2511 2926"
+  },
+  "dumbo_coffee": {
+   "en": "Dengbo Coffee",
+   "zh": "登波咖啡",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0558043,
+   "lng": 121.5203751,
+   "address": "25, Ln. 49, Chifeng St · 赤峰街49巷25號",
+   "mrt": "zhongshan",
+   "hours": "Wed 12:00–18:00"
+  },
+  "missv_chifeng": {
+   "en": "Miss V Bakery Cafe (cinnamon rolls)",
+   "zh": "Miss V Bakery 赤峰店",
+   "type": "food",
+   "area": "Zhongshan 中山",
+   "lat": 25.0556886,
+   "lng": 121.5202932,
+   "address": "1F, 22, Ln. 49, Chifeng St · 赤峰街49巷22號1樓",
+   "mrt": "zhongshan",
+   "hours": "Daily 11:00–19:00"
+  },
+  "eslite_r79": {
+   "en": "Eslite R79 underground book street",
+   "zh": "誠品R79 中山地下書街",
+   "type": "shop",
+   "area": "Zhongshan 中山",
+   "lat": 25.0535,
+   "lng": 121.5203,
+   "address": "B1, 16 Nanjing W. Rd · 南京西路16號B1",
+   "mrt": "zhongshan",
+   "hours": "Bookstore 10:00–21:30; shops from 11:00",
+   "access": "Underground, ~270 m between Zhongshan and Shuanglian stations; accessible toilet. Map point is approximate"
   }
  },
  "days": [
@@ -2516,8 +2632,8 @@
   {
    "date": "2027-01-06",
    "dow": "Wed",
-   "title": "Day trip: Old Caoling Tunnel (Fulong)",
-   "title_zh": "舊草嶺隧道一日遊",
+   "title": "Day trip by train: Old Caoling Tunnel (Fulong)",
+   "title_zh": "火車・舊草嶺隧道一日遊",
    "areas": [
     "Fulong / Old Caoling Tunnel 福隆・舊草嶺",
     "Ximending 西門町"
@@ -2530,65 +2646,70 @@
    },
    "items": [
     {
-     "time": "08:45",
-     "text": "Meet in lobby → private car (Klook 88273, English-speaking driver)",
+     "time": "08:00",
+     "text": "Meet in lobby → Taipei Main Station 台北車站",
      "place": "hotel",
      "kind": "travel",
-     "transport": "Private car ~1 h 15 to Fulong"
+     "transport": "Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line 板南線 one stop · or a short taxi",
+     "note": "Bring a photo ID for the tuk-tuk rental, and cash"
     },
     {
-     "time": "10:00",
-     "text": "Fulong: rent 2 electric tuk-tuks 嘟嘟車 (3 seats each) near the station",
+     "time": "08:33",
+     "text": "Train: Taipei Main Station → Fulong 福隆 (fast local 區間快 4022)",
+     "kind": "travel",
+     "transport": "Taiwan Railway 台鐵 · 1 h 9 min, arrives 09:42 · NT$122 each · no reserved seats",
+     "note": "Missed it? Take the 10:05 (arrives 11:10). The 09:20 leaves earlier but arrives later, 11:15.\nWant a reserved seat? Express 自強 272 leaves 07:24, arrives 08:37, NT$189.\nRecheck the times before you travel"
+    },
+    {
+     "time": "09:50",
+     "text": "Rent 2 electric tuk-tuks 嘟嘟車 (3 seats each)",
      "place": "fulong_station",
      "kind": "travel",
-     "transport": "Car drops at the rental shop"
+     "transport": "A few minutes' walk from the station",
+     "note": "~NT$700 per 1.5 h each, so ~NT$1,400. Cash and ID.\n• Shengyi Giant 生益捷安特: 11 Fulong St, +886 2 2499 1302, 08:00–17:30\n• Persian Gulf 福隆波斯灣: 18 Xinglong St, +886 936 308 645, 08:00–18:00\nCall ahead: ask that 2 are free, who may drive, and that they can enter the tunnel"
     },
     {
-     "time": "10:15",
-     "text": "Tuk-tuk to the Old Caoling Tunnel and through it (2.17 km, flat, covered) to the Shicheng sea view, then back",
+     "time": "10:05",
+     "text": "Ride through the Old Caoling Tunnel to the sea view at the far end (No. 9 Café 九號咖啡), then back",
      "place": "caoling_tunnel",
      "kind": "visit",
-     "note": "Weekday: walking also allowed inside. No entry after ~16:30"
+     "transport": "~30 min each way, ~30 min stop",
+     "note": "Tuk-tuks turn back at the far end; they can't continue on the coast path"
     },
     {
-     "time": "11:45",
-     "text": "Return tuk-tuks; car to Aodi (~10 min)",
-     "place": "fulong_station",
-     "kind": "travel",
-     "transport": "Private car"
-    },
-    {
-     "time": "12:15",
-     "text": "Seafood lunch by the sea",
-     "place": "aodi_eat_see_sea",
+     "time": "11:35",
+     "text": "Return the tuk-tuks; lunch beside the station",
+     "place": "fulong_bento",
      "kind": "meal",
+     "transport": "Short walk",
      "meal": {
-      "main": "aodi_eat_see_sea",
-      "b1": "aodi_maoqilai",
-      "b2": "fulong_bento",
-      "note": "Book the window table"
+      "main": "fulong_bento",
+      "b1": "fuxin_bento",
+      "b2": "sbux_fulong",
+      "note": "Simple wooden-box bento. Chi Fan Kan Hai 吃飯看海 in Aodi is closed on Wednesdays"
      }
     },
     {
-     "time": "13:45",
-     "text": "Optional: Dali Tiangong Temple + coast view (main hall at road level)",
-     "place": "dali_temple",
-     "kind": "visit",
-     "transport": "Car ~25 min"
+     "time": "12:45",
+     "text": "Coffee with a sea view; optional short look at Fulong Beach",
+     "place": "sbux_fulong",
+     "kind": "rest",
+     "transport": "Walk ~5–8 min",
+     "note": "Too windy? Skip it and take an earlier train"
     },
     {
-     "time": "15:00",
-     "text": "Optional: Fulong Beach boardwalk, short look",
-     "place": "fulong_beach",
-     "kind": "visit",
-     "transport": "Car ~20 min"
+     "time": "14:43",
+     "text": "Train: Fulong → Taipei Main Station (express 自強 221)",
+     "kind": "travel",
+     "transport": "59 min, arrives 15:42 · ~NT$183 each · book seats",
+     "note": "Be at the station by 14:25 (lift available).\n• Go back earlier: 13:24 (arrives 14:47) or 14:02 (arrives 15:30), NT$122, no reserved seats\n• Missed it: 14:57 (arrives 16:24), then 16:11 (arrives 17:43) or 16:28 express (arrives 17:35)"
     },
     {
-     "time": "15:30",
-     "text": "Drive back; rest at the hotel",
+     "time": "15:45",
+     "text": "Back to the hotel; rest",
      "place": "hotel",
      "kind": "rest",
-     "transport": "Car ~1 h 15"
+     "transport": "Blue Line one stop to Shandao Temple 善導寺 Exit 6/3, or a short taxi · hotel ~16:05"
     },
     {
      "time": "18:00",
@@ -2604,8 +2725,19 @@
      }
     }
    ],
-   "rain_backup": "Tunnel is covered, but the north-east coast is windy and wet in January. In heavy rain or strong wind, swap with an Ideas day (Zhongshan → Ximending, mostly indoor) or spare day S2 or S6.",
-   "mrt": "Not used by day (private car). Dinner: taxi is the plan; MRT alt: Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Ximen 西門 Exit 6/4 (lift); avoid Ximen 2/5"
+   "rain_backup": "The tunnel is covered, but the coast is windy and wet in January. In heavy rain or strong wind, switch this day to one of the wet-weather plans below. Both end at Chifeng Street 赤峰街 and Eslite Nanxi 誠品南西.",
+   "mrt": "Shandao Temple 善導寺 Exit 6/3 → Taipei Main Station 台北車站 → 08:33 train → Fulong 福隆 09:42. Back: 14:43 train → 15:42. Dinner: taxi, or Shandao Temple → Ximen 西門 Exit 6/4 (lift); avoid Ximen 2/5",
+   "why": "Check the forecast for Fulong 福隆 on Tuesday night. Heavy rain or strong wind: switch to a wet-weather plan below.",
+   "wet_options": [
+    {
+     "id": "S7",
+     "label": "Start at Shuanglian market"
+    },
+    {
+     "id": "S8",
+     "label": "Start at Zhongshan, more indoors"
+    }
+   ]
   },
   {
    "date": "2027-01-07",
@@ -2769,6 +2901,219 @@
   }
  ],
  "spare_days": [
+  {
+   "id": "S7",
+   "title": "Shuanglian start: market → Chifeng Street → Eslite Nanxi (bad weather on Wed 6)",
+   "title_zh": "雙連・赤峰街・誠品南西",
+   "closed": "some shops: Mon, Tue",
+   "swap_into": [
+    "2027-01-06"
+   ],
+   "areas": [
+    "Zhongshan 中山"
+   ],
+   "items": [
+    {
+     "time": "10:00",
+     "text": "Meet in lobby → Shuanglian 雙連",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Taxi ~10 min · MRT alt: Shandao Temple 善導寺 → Taipei Main 台北車站, change to the Red Line → Shuanglian 雙連 Exit 2 (lift)"
+    },
+    {
+     "time": "10:15",
+     "text": "Shuanglian Morning Market, walking north to the temple",
+     "place": "shuanglian_market",
+     "kind": "visit",
+     "note": "Outdoor lane, crowded. In heavy rain go straight to the sweet soup shop"
+    },
+    {
+     "time": "10:45",
+     "text": "Wenchang Temple (god of study)",
+     "place": "wenchang_temple",
+     "kind": "visit",
+     "transport": "~3 min walk at the north end of the market"
+    },
+    {
+     "time": "11:10",
+     "text": "Warm break: sweet soup with rice balls, sesame mochi 燒麻糬",
+     "place": "shuanglian_tangyuan",
+     "kind": "rest",
+     "transport": "Walk ~5 min back to Minsheng W. Rd 民生西路"
+    },
+    {
+     "time": "11:45",
+     "text": "Lunch at the north end of Chifeng Street 赤峰街",
+     "place": "pick_waku",
+     "kind": "meal",
+     "transport": "Walk ~5 min",
+     "meal": {
+      "main": "pick_waku",
+      "b1": "mianxian_ding",
+      "b2": "have_a_seat",
+      "note": "cafe waku: savoury pastries and cakes. Want a full Taiwanese meal with seats and lifts? Go to Have a Seat in Eslite"
+     }
+    },
+    {
+     "time": "12:45",
+     "text": "Walk south along Chifeng Street: small shops",
+     "place": "zhongshan_lanes",
+     "kind": "visit",
+     "transport": "Flat, ~600 m, outdoors between shops",
+     "note": "North to south, all listed open on Wednesdays:\n• Kuite Tokyo 魁特東京都選物, 1, Ln. 71: Japanese goods, 11:00–20:00\n• Min Shi 皿室, 1, Ln. 49: tableware, 12:00–20:00\n• Jiu Mu Li Wu 舊目立屋, 2, Ln. 49: Japanese tableware, from 12:00 or 13:00 (sources differ)\n• Xiaoqi 小器生活, 28-3 Chifeng St: Japanese homeware, 12:00–20:00\n• SNAPPP 寫真私館, 28-2 Chifeng St: film cameras, from 14:00\n• Natural Kitchen, 28, Ln. 3: small homeware, 11:00–21:00\n• Insane21 Toys, 23, Ln. 1, Sec. 2, Chengde Rd: toys, 12:00–21:00"
+    },
+    {
+     "time": "13:45",
+     "text": "Coffee or dessert on Chifeng Street",
+     "place": "missv_chifeng",
+     "kind": "meal",
+     "transport": "On the way",
+     "meal": {
+      "main": "missv_chifeng",
+      "b1": "dumbo_coffee",
+      "b2": "pick_huoshi",
+      "note": "Huo Shi: warm sweet soups and shaved ice, opens 13:00. More: XHALE 敘, 35-1 Chifeng St, 11:30–19:30 · Pai Pai Cannoli, 5, Ln. 17, 12:00–19:45. Closed Wednesdays: 點冰室, 蜜菓拾伍, OLO Coffee"
+     }
+    },
+    {
+     "time": "14:45",
+     "text": "Eslite Spectrum Nanxi: 4F Taiwan design brands and food gifts, 5F bookstore",
+     "place": "eslite_nanxi",
+     "kind": "visit",
+     "transport": "Walk ~5 min to the south end",
+     "note": "Indoors, with lifts and seats. Open to 22:00"
+    },
+    {
+     "time": "16:30",
+     "text": "Back to the hotel; rest",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "Taxi ~10 min · MRT alt: Zhongshan 中山 Exit 4/5/6 (lift) → Taipei Main 台北車站 → Shandao Temple 善導寺"
+    },
+    {
+     "time": "18:00",
+     "text": "Dinner (book)",
+     "place": "mala_ximen",
+     "kind": "meal",
+     "transport": "Taxi ~10 min",
+     "meal": {
+      "main": "mala_ximen",
+      "b1": "mongkok_hotpot",
+      "b2": "diaomin",
+      "note": "Mild soup options available"
+     }
+    }
+   ],
+   "rain_backup": "Outdoors: the market and the walk between shops. Indoors: lunch, cafés and Eslite. In heavy rain, take a taxi straight to Eslite Nanxi at 11:00 and have lunch there."
+  },
+  {
+   "id": "S8",
+   "title": "Zhongshan start, more indoors: underground book street → Chifeng Street → Eslite Nanxi (bad weather on Wed 6)",
+   "title_zh": "中山地下書街・赤峰街・誠品南西",
+   "closed": "some shops: Mon, Tue",
+   "swap_into": [
+    "2027-01-06"
+   ],
+   "areas": [
+    "Zhongshan 中山"
+   ],
+   "items": [
+    {
+     "time": "10:00",
+     "text": "MRT to Zhongshan station 中山",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Shandao Temple 善導寺 Exit 6 (escalators) or 3 (lift) → Blue Line 板南線 one stop to Taipei Main 台北車站 → Red Line 淡水信義線 towards Tamsui 淡水, one stop to Zhongshan 中山 · ~15–20 min",
+     "note": "If you come up to the street: Exits 4, 5 and 6 have lifts; avoid Exits 2 and 3 (stairs)"
+    },
+    {
+     "time": "10:20",
+     "text": "Underground book street, walking north towards Shuanglian",
+     "place": "eslite_r79",
+     "kind": "visit",
+     "transport": "Underground at Zhongshan station: follow signs to 中山地下街 / 誠品R79",
+     "note": "Dry and indoors. Bookstore opens 10:00, other shops 11:00"
+    },
+    {
+     "time": "11:00",
+     "text": "If the rain is light: Shuanglian Morning Market and Wenchang Temple",
+     "place": "shuanglian_market",
+     "kind": "visit",
+     "transport": "Come up near Shuanglian station 雙連",
+     "note": "Outdoors; stalls start packing up before 13:00.\nHeavy rain? Skip the market and Chifeng Street: go back through the book street to Eslite Nanxi (opens 11:00, beside Zhongshan Exit 1) for lunch at Have a Seat 食習 4F, then stay there"
+    },
+    {
+     "time": "11:35",
+     "text": "Warm break: sweet soup with rice balls, sesame mochi 燒麻糬",
+     "place": "shuanglian_tangyuan",
+     "kind": "rest",
+     "transport": "Walk ~5 min"
+    },
+    {
+     "time": "12:00",
+     "text": "Lunch at the north end of Chifeng Street 赤峰街",
+     "place": "pick_waku",
+     "kind": "meal",
+     "transport": "Walk ~5 min",
+     "meal": {
+      "main": "pick_waku",
+      "b1": "mianxian_ding",
+      "b2": "have_a_seat",
+      "note": "cafe waku: savoury pastries and cakes. Want a full Taiwanese meal with seats and lifts? Go to Have a Seat in Eslite"
+     }
+    },
+    {
+     "time": "12:45",
+     "text": "Walk south along Chifeng Street: small shops",
+     "place": "zhongshan_lanes",
+     "kind": "visit",
+     "transport": "Flat, ~600 m, outdoors between shops",
+     "note": "North to south, all listed open on Wednesdays:\n• Kuite Tokyo 魁特東京都選物, 1, Ln. 71: Japanese goods, 11:00–20:00\n• Min Shi 皿室, 1, Ln. 49: tableware, 12:00–20:00\n• Jiu Mu Li Wu 舊目立屋, 2, Ln. 49: Japanese tableware, from 12:00 or 13:00 (sources differ)\n• Xiaoqi 小器生活, 28-3 Chifeng St: Japanese homeware, 12:00–20:00\n• SNAPPP 寫真私館, 28-2 Chifeng St: film cameras, from 14:00\n• Natural Kitchen, 28, Ln. 3: small homeware, 11:00–21:00\n• Insane21 Toys, 23, Ln. 1, Sec. 2, Chengde Rd: toys, 12:00–21:00"
+    },
+    {
+     "time": "13:45",
+     "text": "Coffee or dessert on Chifeng Street",
+     "place": "missv_chifeng",
+     "kind": "meal",
+     "transport": "On the way",
+     "meal": {
+      "main": "missv_chifeng",
+      "b1": "dumbo_coffee",
+      "b2": "pick_huoshi",
+      "note": "Huo Shi: warm sweet soups and shaved ice, opens 13:00. More: XHALE 敘, 35-1 Chifeng St, 11:30–19:30 · Pai Pai Cannoli, 5, Ln. 17, 12:00–19:45. Closed Wednesdays: 點冰室, 蜜菓拾伍, OLO Coffee"
+     }
+    },
+    {
+     "time": "14:45",
+     "text": "Eslite Spectrum Nanxi: 4F Taiwan design brands and food gifts, 5F bookstore",
+     "place": "eslite_nanxi",
+     "kind": "visit",
+     "transport": "Walk ~5 min to the south end",
+     "note": "Indoors, with lifts and seats. Open to 22:00"
+    },
+    {
+     "time": "16:30",
+     "text": "Back to the hotel; rest",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "Taxi ~10 min · MRT alt: Zhongshan 中山 Exit 4/5/6 (lift) → Taipei Main 台北車站 → Shandao Temple 善導寺"
+    },
+    {
+     "time": "18:00",
+     "text": "Dinner (book)",
+     "place": "mala_ximen",
+     "kind": "meal",
+     "transport": "Taxi ~10 min",
+     "meal": {
+      "main": "mala_ximen",
+      "b1": "mongkok_hotpot",
+      "b2": "diaomin",
+      "note": "Mild soup options available"
+     }
+    }
+   ],
+   "rain_backup": "Indoors: book street, lunch, cafés and Eslite. Outdoors: market and Chifeng Street; skip both in heavy rain."
+  },
   {
    "id": "S6",
    "title": "Old Taipei: Dadaocheng + Huashan (was Mon 4)",
@@ -3931,9 +4276,8 @@
   "Lunch Tue 5 Jan 11:45, 4 pax: call Shanmulin 杉木林餐廳 +886 2 2861 7159",
   "Airport van 機場接送 Taiwan (Klook) — both booked and confirmed 25 Nov: 3 Jan Taoyuan 桃園機場 → hotel; 8 Jan 13:30 hotel → Taoyuan T2. Ask the 3 Jan operator to confirm the later 19:20 pick-up (requested, pending; booked time is 17:20) and the meeting point (voucher says Terminal 1 Gates 21–22; SQ878 lands at Terminal 2). Driver details arrive 3 h–1 day before; turn on 'allow others to add me as a friend' in the messaging app",
   "Airport van Singapore (Kelvin): 3 Jan 07:45 and 08:00 pick-ups → Changi T3; 8 Jan Changi → home after SQ879 lands 22:20 — booked; correct his message (3 Jan is a Sunday; return is 8 Jan 2027, not 2026)",
-  "Klook 88273 private car, Wed 6 Jan 08:45, Old Caoling Tunnel 舊草嶺隧道: English-speaking driver, 5-seater ~S$211 or 9-seater ~S$262 + Gongliao 貢寮 surcharge TWD 1,000 (TWD 1,600 if Dali 大里/Toucheng 頭城); confirm 8 h is enough",
-  "Electric tuk-tuks 嘟嘟車 at Fulong 福隆 (2 × 3-seat, ~NT$700 / 1.5 h each): pay on the day; check weekday walking rule and 08:30–17:00 hours",
-  "Aodi 澳底 seafood lunch Wed 6 Jan 12:15: book Chi Fan Kan Hai 吃飯看海 window table, 4 pax",
+  "Train back Wed 6 Jan: Fulong 福隆 14:43 → Taipei 15:42, express 自強 221, 4 seats, ~NT$183 each: book on railway.gov.tw or at a station. The 08:33 train out needs no booking",
+  "Electric tuk-tuks 嘟嘟車 at Fulong 福隆, Wed 6 Jan ~09:50, 2 × 3-seat (~NT$700 / 1.5 h each): call Shengyi Giant 生益捷安特 +886 2 2499 1302. Ask who may drive, what ID they need, and that tuk-tuks can enter the tunnel",
   "Teaday 喝茶天 茶家食堂 (Yingge 鶯歌): Mon 4 Jan 11:45 lunch, 4 pax: call +886 2 2678 2782 and ask if the side door has steps",
   "Kao Chi 高記 (Xinsheng 新生店): Mon 4 Jan 18:00 dinner, 4 pax: call +886 2 2325 7839",
   "Mala Hotpot 馬辣 (Ximen 西門店): Wed 6 Jan 18:00, 4 pax",
