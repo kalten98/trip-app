@@ -2245,8 +2245,14 @@
    ],
    "items": [
     {
+     "time": "07:45",
+     "text": "Singapore: airport van, first pick-up",
+     "kind": "travel",
+     "transport": "Kelvin's airport van (Singapore); pick-up details in Bookings after the group code"
+    },
+    {
      "time": "08:00",
-     "text": "Singapore: Kelvin's van picks us up at home → Changi T3 (approx. time; 2 pick-up points)",
+     "text": "Singapore: airport van, second pick-up → Changi T3",
      "kind": "travel",
      "transport": "Kelvin's airport van (Singapore); pick-up details in Bookings after the group code"
     },
@@ -2260,24 +2266,26 @@
      "time": "16:20",
      "text": "Immigration and bags; buy EasyCard 悠遊卡 at a convenience store",
      "place": "tpe_t2",
-     "kind": "travel"
+     "kind": "travel",
+     "note": "Manpower shortage at Taoyuan airport: expect delays of about 2 h"
     },
     {
      "time": "17:20",
-     "text": "Meet the Klook van driver after customs (voucher meeting point: Arrival Hall near Gates 21–22; driver messages you; waits up to 90 min after landing)",
+     "text": "Meet the Klook van driver after customs. Booked time 17:20; later pick-up at 19:20 requested, not confirmed yet",
      "place": "tpe_t2",
      "kind": "travel",
      "transport": "Klook airport van (Hyundai Staria / VW T6, max 7 pax, 8 bags) → hotel, ~50–60 min",
-     "note": "Voucher says Terminal 1 but SQ878 lands at Terminal 2 — confirm with the operator before the trip"
-    },
-    {
-     "time": "18:30",
-     "text": "Hotel check-in",
-     "place": "hotel",
-     "kind": "hotel"
+     "note": "Meeting point on the voucher: Arrival Hall near Gates 21–22; driver messages you; waits up to 90 min after landing (about 17:50 if we land on time), so get the 19:20 change confirmed. Voucher says Terminal 1 but SQ878 lands at Terminal 2: confirm with the operator before the trip"
     },
     {
      "time": "19:00",
+     "text": "Hotel check-in",
+     "place": "hotel",
+     "kind": "hotel",
+     "note": "If the 19:20 van is confirmed: reach the hotel about 20:10–20:20, check in about 20:20"
+    },
+    {
+     "time": "19:30",
      "text": "Dinner near the hotel",
      "place": "formosa_chang_huashan",
      "kind": "meal",
@@ -2287,17 +2295,11 @@
       "b1": "kitchen12",
       "b2": "huashan1914",
       "note": "Same-brand fallback: Formosa Chang Zhongxiao Xinsheng store (Ln. 134, Sec. 2, Zhongxiao E. Rd)"
-     }
-    },
-    {
-     "time": "20:00",
-     "text": "Optional stroll: Huashan 1914 at night (if dry)",
-     "place": "huashan1914",
-     "kind": "visit",
-     "transport": "Walk 5 min; taxi back"
+     },
+     "note": "If the 19:20 van is confirmed: dinner about 20:45 (Formosa Chang is listed as open until 22:00; Kitchen 12 closes at 21:00)"
     }
    ],
-   "rain_backup": "Arrival evening only; skip the stroll if wet.",
+   "rain_backup": "Arrival evening only. If wet, take a taxi to dinner.",
    "mrt": "Hotel station Shandao Temple 善導寺: Exit 6 (2 escalators, hotel side); fallback Exit 3 (lift, across Zhongxiao E. Rd); avoid 2, 5",
    "near_hotel": [
     "px_mart",
@@ -3912,8 +3914,8 @@
  "to_book": [
   "Klook private car, Tue 5 Jan 09:00, Yangmingshan 陽明山 (7-seater, 8 h) — booked. Ask the operator (in Bookings): mountain surcharge TWD 300 or 800, and that the 09:45 first stop is fine",
   "Lunch Tue 5 Jan 11:45, 4 pax: call Shanmulin 杉木林餐廳 +886 2 2861 7159",
-  "Airport van 機場接送 Taiwan (Klook) — both booked and confirmed 25 Nov: 3 Jan Taoyuan 桃園機場 → hotel; 8 Jan 13:30 hotel → Taoyuan T2. Ask the 3 Jan operator to confirm the meeting point (voucher says Terminal 1 Gates 21–22; SQ878 lands at Terminal 2). Driver details arrive 3 h–1 day before; turn on 'allow others to add me as a friend' in the messaging app",
-  "Airport van Singapore (Kelvin): 3 Jan ~08:00 home → Changi T3; 8 Jan Changi → home after SQ879 lands 22:20 — booked; correct his message (3 Jan is a Sunday; return is 8 Jan 2027, not 2026)",
+  "Airport van 機場接送 Taiwan (Klook) — both booked and confirmed 25 Nov: 3 Jan Taoyuan 桃園機場 → hotel; 8 Jan 13:30 hotel → Taoyuan T2. Ask the 3 Jan operator to confirm the later 19:20 pick-up (requested, pending; booked time is 17:20) and the meeting point (voucher says Terminal 1 Gates 21–22; SQ878 lands at Terminal 2). Driver details arrive 3 h–1 day before; turn on 'allow others to add me as a friend' in the messaging app",
+  "Airport van Singapore (Kelvin): 3 Jan 07:45 and 08:00 pick-ups → Changi T3; 8 Jan Changi → home after SQ879 lands 22:20 — booked; correct his message (3 Jan is a Sunday; return is 8 Jan 2027, not 2026)",
   "Klook 88273 private car, Wed 6 Jan 08:45, Old Caoling Tunnel 舊草嶺隧道: English-speaking driver, 5-seater ~S$211 or 9-seater ~S$262 + Gongliao 貢寮 surcharge TWD 1,000 (TWD 1,600 if Dali 大里/Toucheng 頭城); confirm 8 h is enough",
   "Electric tuk-tuks 嘟嘟車 at Fulong 福隆 (2 × 3-seat, ~NT$700 / 1.5 h each): pay on the day; check weekday walking rule and 08:30–17:00 hours",
   "Aodi 澳底 seafood lunch Wed 6 Jan 12:15: book Chi Fan Kan Hai 吃飯看海 window table, 4 pax",
