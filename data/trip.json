@@ -1247,7 +1247,8 @@
    "lng": 121.51021,
    "address": "61, Sec. 1, Dihua St · 迪化街一段61號",
    "mrt": "daqiaotou",
-   "access": "Listed wheelchair accessible"
+   "access": "Listed wheelchair accessible",
+   "hours": "Daily 07:00–19:00"
   },
   "dihua_street": {
    "en": "Dihua Street",
@@ -2350,6 +2351,126 @@
    "mrt": "zhongshan",
    "hours": "Bookstore 10:00–21:30; shops from 11:00",
    "access": "Underground, ~270 m between Zhongshan and Shuanglian stations; accessible toilet. Map point is approximate"
+  },
+  "liufenpu": {
+   "en": "Liu Fen Pu Gifts (New Year decorations)",
+   "zh": "六分埔禮品",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.049562,
+   "lng": 121.515188,
+   "address": "9 and 9-2, Taiyuan Rd · 太原路9號",
+   "hours": "Daily 10:30–20:30",
+   "note": "Red packets, couplets, door and window stickers. +886 2 2550 9976"
+  },
+  "president_office": {
+   "en": "Presidential Office (visitor entrance, Gate 3)",
+   "zh": "總統府 3號門",
+   "type": "sight",
+   "area": "Hotel / Shandao Temple 善導寺",
+   "lat": 25.0406,
+   "lng": 121.5112,
+   "address": "Corner of Baoqing Rd and Boai Rd · 寶慶路與博愛路口",
+   "hours": "Mon–Fri 09:00–12:00, last entry 11:30",
+   "note": "Free Year of the Goat couplets and red packets until 3 Feb, while stocks last. Bring passports. Map position approximate",
+   "verify": true
+  },
+  "juelin": {
+   "en": "Jue Lin Nuts (main store)",
+   "zh": "爵林堅果坊 迪化總店",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.056437,
+   "lng": 121.509937,
+   "address": "89, Sec. 1, Dihua St · 迪化街一段89號",
+   "mrt": "daqiaotou",
+   "hours": "Mon–Fri 09:30–18:30; Sat–Sun to 19:30",
+   "note": "Peanut candy, cashew and almond crisps, gift boxes. +886 2 2883 2958"
+  },
+  "liancheng": {
+   "en": "Lian Cheng Mullet Roe",
+   "zh": "聯成食品 烏魚子",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.056437,
+   "lng": 121.509813,
+   "address": "106, Sec. 1, Dihua St · 迪化街一段106號",
+   "mrt": "daqiaotou",
+   "hours": "Daily 09:50–18:50",
+   "note": "Mullet roe 烏魚子, bird's nest, dried seafood. +886 2 2556 2716"
+  },
+  "gaojian": {
+   "en": "Gao Jian bamboo and bag shop",
+   "zh": "高建桶店",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.059062,
+   "lng": 121.509437,
+   "address": "204, Sec. 1, Dihua St · 迪化街一段204號",
+   "mrt": "daqiaotou",
+   "hours": "Daily 09:00–18:30",
+   "note": "Woven market bags 茄芷袋, baskets, wooden kitchenware. +886 2 2557 3604"
+  },
+  "inblooom": {
+   "en": "inBlooom Together",
+   "zh": "印花作夥 印花樂",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.060063,
+   "lng": 121.509313,
+   "address": "248, Sec. 1, Dihua St · 迪化街一段248號",
+   "mrt": "daqiaotou",
+   "hours": "Daily 10:00–18:00; closed last Tue of the month",
+   "note": "Taiwan-print fabric gifts, bags, towels; tea chocolate upstairs. +886 2 2557 0506"
+  },
+  "couplets295": {
+   "en": "Handwritten couplets shop",
+   "zh": "手寫春聯",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.0617,
+   "lng": 121.5093,
+   "address": "295, Sec. 1, Dihua St · 迪化街一段295號",
+   "mrt": "daqiaotou",
+   "hours": "Hours not known",
+   "note": "Handwritten couplets 春聯. From one visitor's post, so it may be closed or gone. Map position approximate",
+   "verify": true
+  },
+  "litingxiang": {
+   "en": "Li Ting Xiang Pastry (Lee Cake)",
+   "zh": "李亭香 迪化街本店",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.062062,
+   "lng": 121.509313,
+   "address": "309, Sec. 1, Dihua St · 迪化街一段309號",
+   "mrt": "daqiaotou",
+   "hours": "Daily 10:00–19:00",
+   "note": "Traditional pastries, mini cream puffs, gift boxes. +886 2 7746 2200 ext. 200"
+  },
+  "jiangji": {
+   "en": "Chiang Ji Hua Long (pork paper)",
+   "zh": "江記華隆",
+   "type": "shop",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.062188,
+   "lng": 121.509313,
+   "address": "311, Sec. 1, Dihua St · 迪化街一段311號",
+   "mrt": "daqiaotou",
+   "hours": "Mon–Sat 08:00–19:00; Sun to 18:00",
+   "note": "Crispy almond pork paper, pork jerky. +886 2 2552 8327"
+  },
+  "rice_shine": {
+   "en": "Rice & Shine, Dihua store",
+   "zh": "稻舍食館 迪化店",
+   "type": "food",
+   "area": "Dadaocheng 大稻埕",
+   "lat": 25.062438,
+   "lng": 121.509313,
+   "address": "329, Sec. 1, Dihua St · 迪化街一段329號",
+   "mrt": "daqiaotou",
+   "hours": "Daily 12:00–21:00",
+   "note": "Taiwanese set meals in an old rice mill. 2nd floor is stairs only: ask for a 1st-floor table. +886 2 2550 6607"
   }
  },
  "days": [
@@ -2801,7 +2922,15 @@
     }
    ],
    "rain_backup": "Fully indoor.",
-   "mrt": "Shandao Temple Exit 6 → Blue Line 板南線 direct → Nangang Exhibition Center Exit 2A/2 (lift) for LaLaport; Exit 5 for dinner"
+   "mrt": "Shandao Temple Exit 6 → Blue Line 板南線 direct → Nangang Exhibition Center Exit 2A/2 (lift) for LaLaport; Exit 5 for dinner",
+   "wet_options": [
+    {
+     "id": "S9",
+     "label": "Lunar New Year shopping at Dihua Street"
+    }
+   ],
+   "options_title": "Alternative plan",
+   "options_title_zh": "替代行程"
   },
   {
    "date": "2027-01-08",
@@ -2905,6 +3034,171 @@
   }
  ],
  "spare_days": [
+  {
+   "id": "S9",
+   "title": "Lunar New Year shopping: Dihua Street + Nangang",
+   "title_zh": "迪化街年貨・南港",
+   "closed": "none on Thu 7",
+   "swap_into": [
+    "2027-01-07"
+   ],
+   "areas": [
+    "Dadaocheng 大稻埕",
+    "Nangang 南港"
+   ],
+   "items": [
+    {
+     "time": "09:00",
+     "text": "Optional early start: free New Year couplets and red packets at the Presidential Office",
+     "place": "president_office",
+     "kind": "visit",
+     "transport": "Taxi ~10 min from the hotel, then taxi ~10 min to Liu Fen Pu",
+     "note": "Weekdays only, last entry 11:30, while stocks last. Bring passports for the ID check. Skip this to start at 10:15"
+    },
+    {
+     "time": "10:15",
+     "text": "Taxi to the New Year decorations shop",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Taxi ~10 min. Show: 太原路9號"
+    },
+    {
+     "time": "10:30",
+     "text": "New Year decorations: red packets, couplets, door and window stickers",
+     "place": "liufenpu",
+     "kind": "visit",
+     "note": "Two shops side by side, 9 and 9-2. Call first to check the New Year stock is out: +886 2 2550 9976"
+    },
+    {
+     "time": "11:10",
+     "text": "Xiahai City God Temple, then shop north along Dihua Street",
+     "place": "xiahai",
+     "kind": "visit",
+     "transport": "Taxi ~5 min. Show: 迪化街一段61號",
+     "note": "The big New Year street market runs 23 Jan to 4 Feb, after our trip. These are the regular shops"
+    },
+    {
+     "time": "11:20",
+     "text": "No. 89: peanut candy, nut crisps, gift boxes",
+     "place": "juelin",
+     "kind": "visit",
+     "transport": "Walk north, same street",
+     "note": "Tasting is usually offered. +886 2 2883 2958"
+    },
+    {
+     "time": "11:30",
+     "text": "No. 106: mullet roe 烏魚子, bird's nest, dried seafood",
+     "place": "liancheng",
+     "kind": "visit",
+     "transport": "Nearly opposite",
+     "note": "Ask for vacuum packs. Singapore's food list does not name mullet roe: check with SFA before buying. +886 2 2556 2716"
+    },
+    {
+     "time": "11:45",
+     "text": "No. 204: woven market bags, baskets, wooden kitchenware",
+     "place": "gaojian",
+     "kind": "visit",
+     "transport": "Walk north, same street ~4 min",
+     "note": "Buy a bag here to carry the shopping. +886 2 2557 3604"
+    },
+    {
+     "time": "11:55",
+     "text": "No. 248: Taiwan-print fabric gifts and tea chocolate",
+     "place": "inblooom",
+     "kind": "visit",
+     "transport": "Walk north, same street ~2 min",
+     "note": "+886 2 2557 0506"
+    },
+    {
+     "time": "12:05",
+     "text": "No. 247: Japanese-style sweets and strawberry daifuku",
+     "place": "pick_wagashi",
+     "kind": "visit",
+     "transport": "Across the street",
+     "note": "No cash: bring a card. Strawberry daifuku queues can be very long; skip it if so. +886 2 2553 9553"
+    },
+    {
+     "time": "12:15",
+     "text": "No. 295: handwritten couplets, if open",
+     "place": "couplets295",
+     "kind": "visit",
+     "transport": "Walk north, same street ~2 min",
+     "note": "Bonus stop: known only from one visitor's post"
+    },
+    {
+     "time": "12:20",
+     "text": "No. 309: traditional pastries and gift boxes",
+     "place": "litingxiang",
+     "kind": "visit",
+     "transport": "Walk north, same street ~1 min",
+     "note": "+886 2 7746 2200 ext. 200"
+    },
+    {
+     "time": "12:30",
+     "text": "No. 311: crispy almond pork paper, pork jerky",
+     "place": "jiangji",
+     "kind": "visit",
+     "transport": "Next door",
+     "note": "Buy pork only to take home: Singapore allows pork from Taiwan, but not beef or chicken, including jerky. Limit 5 kg each. +886 2 2552 8327"
+    },
+    {
+     "time": "12:45",
+     "text": "Lunch at the end of the walk (book)",
+     "place": "rice_shine",
+     "kind": "meal",
+     "transport": "Walk north, same street ~1 min",
+     "meal": {
+      "main": "rice_shine",
+      "b1": "oriental_guizhou",
+      "b2": "elementi",
+      "note": "Book for 4: +886 2 2550 6607. Ask for a 1st-floor table; the 2nd floor is stairs only. Open 12:00–21:00, 90-minute table limit"
+     }
+    },
+    {
+     "time": "14:00",
+     "text": "Drop the shopping at the hotel; rest",
+     "place": "hotel",
+     "kind": "rest",
+     "transport": "Taxi ~15 min. Show: 忠孝東路一段31號",
+     "note": "No taxi? Walk ~5–7 min to Daqiaotou 大橋頭 Exit 1 (lift) → Orange Line to Zhongxiao Xinsheng 忠孝新生 → Blue Line one stop to Shandao Temple 善導寺 Exit 6/3"
+    },
+    {
+     "time": "15:00",
+     "text": "Leave for Nangang",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Taxi ~25 min, or Blue Line 板南線 direct to Nangang Exhibition Center 南港展覽館 Exit 2A/2 (lift)"
+    },
+    {
+     "time": "15:30",
+     "text": "LaLaport Taipei Nangang",
+     "place": "lalaport",
+     "kind": "visit"
+    },
+    {
+     "time": "17:30",
+     "text": "Dinner: ginger duck hotpot",
+     "place": "diwang",
+     "kind": "meal",
+     "transport": "Short taxi, or ~3 min walk from Nangang Exhibition Center 南港展覽館 Exit 5 (lift + escalator)",
+     "meal": {
+      "main": "diwang",
+      "b1": "han_mei_shan",
+      "b2": "mitsuboshi"
+     }
+    },
+    {
+     "time": "19:30",
+     "text": "Taxi back; pack",
+     "place": "hotel",
+     "kind": "travel",
+     "transport": "Taxi ~25 min"
+    }
+   ],
+   "rain_backup": "Most of Dihua Street 迪化街 has covered arcades. In heavy rain, take a taxi straight to No. 309 and work back from there.",
+   "mrt": "Taxi is the plan. Back from Dihua Street: Daqiaotou 大橋頭 Exit 1 (lift). To Nangang: Blue Line direct",
+   "why": "Food home to Singapore: pork from Taiwan is allowed, beef and chicken are not (jerky too). Nuts, sweets and pastries: up to 5 kg each person. Source: SFA list, updated 2 Nov 2026."
+  },
   {
    "id": "S7",
    "title": "Shuanglian start: market → Chifeng Street → Eslite Nanxi (bad weather on Wed 6)",
@@ -4288,7 +4582,8 @@
   "Confirm hours: Di Wang Shibu 帝王食補 (Shimao 世貿店), Formosa Chang 鬍鬚張 (Huashan 華山店)",
   "Confirm lifts/stairs: Wan Nian Building 萬年大樓, Mala Hotpot 馬辣 2F, Fuhang Soy Milk 阜杭豆漿 2F",
   "Check escalator direction at 1-escalator MRT exits (direction not in open data)",
-  "REMINDER: Taipei Zoo Penguin Walk 企鵝走路趣 — check english.zoo.gov.taipei / news ~20 Dec and again 1–2 Jan for any session on 4–7 Jan. If announced: tell Claude to update spare day S4 with the date, times and sticker rules, then swap it into that day. If none: leave S4 unused"
+  "REMINDER: Taipei Zoo Penguin Walk 企鵝走路趣 — check english.zoo.gov.taipei / news ~20 Dec and again 1–2 Jan for any session on 4–7 Jan. If announced: tell Claude to update spare day S4 with the date, times and sticker rules, then swap it into that day. If none: leave S4 unused",
+  "Only if we use the Dihua Street 迪化街 shopping day (Thu 7 Jan): lunch at Rice & Shine 稻舍 12:45, 4 pax, 1st-floor table: +886 2 2550 6607. Also call Liu Fen Pu 六分埔禮品 +886 2 2550 9976 to check the New Year stock is out"
  ],
  "sources": [
   "02 Itinerary/itinerary-confirmed-261122.md",
@@ -4296,6 +4591,7 @@
   "OpenStreetMap Nominatim geocoding (261122)",
   "Google Maps saved lists (261122)",
   "Trip notes 261224 (Taiwan part); hours: Google Maps + hilai-foods.com, 261224",
-  "Yingge + Sanxia day (1 Jan 2027): venue hours from CNA, Google Maps and Sanxia shop listings; Sanying Line exits from Wikipedia"
+  "Yingge + Sanxia day (1 Jan 2027): venue hours from CNA, Google Maps and Sanxia shop listings; Sanying Line exits from Wikipedia",
+  "Dihua Street New Year shopping (2 Jan 2027): hours and positions from Google Maps, shop pages; food rules from sfa.gov.sg"
  ]
 }
