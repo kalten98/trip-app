@@ -2510,11 +2510,11 @@
     },
     {
      "time": "17:20",
-     "text": "Meet the Klook van driver after customs. Booked time 17:20; later pick-up at 19:20 requested, not confirmed yet",
+     "text": "Meet the Klook van driver at Terminal 2, after customs. Booked time 17:20; later pick-up at 19:20 requested, not confirmed yet",
      "place": "tpe_t2",
      "kind": "travel",
      "transport": "Klook airport van (Hyundai Staria / VW T6, max 7 pax, 8 bags) → hotel, ~50–60 min",
-     "note": "Meeting point on the voucher: Arrival Hall near Gates 21–22; driver messages you; waits up to 90 min after landing (about 17:50 if we land on time), so get the 19:20 change confirmed. Voucher says Terminal 1 but SQ878 lands at Terminal 2: confirm with the operator before the trip"
+     "note": "Meeting point: Terminal 2, 1F Arrival Hall, near Gates 21–22; driver messages you; waits up to 90 min after landing (about 17:50 if we land on time), so get the 19:20 change confirmed. Tell the driver we land at Terminal 2, because the voucher is printed with Terminal 1"
     },
     {
      "time": "19:00",
@@ -4572,7 +4572,7 @@
  "to_book": [
   "Klook private car, Tue 5 Jan 09:00, Yangmingshan 陽明山 (7-seater, 8 h) — booked. Ask the operator (in Bookings): mountain surcharge TWD 300 or 800, and that the 09:45 first stop is fine",
   "Lunch Tue 5 Jan 11:45, 4 pax: call Shanmulin 杉木林餐廳 +886 2 2861 7159",
-  "Airport van 機場接送 Taiwan (Klook) — both booked and confirmed 25 Nov: 3 Jan Taoyuan 桃園機場 → hotel; 8 Jan 13:30 hotel → Taoyuan T2. Ask the 3 Jan operator to confirm the later 19:20 pick-up (requested, pending; booked time is 17:20) and the meeting point (voucher says Terminal 1 Gates 21–22; SQ878 lands at Terminal 2). Driver details arrive 3 h–1 day before; turn on 'allow others to add me as a friend' in the messaging app",
+  "Airport van 機場接送 Taiwan (Klook) — both booked and confirmed 25 Nov: 3 Jan Taoyuan 桃園機場 → hotel; 8 Jan 13:30 hotel → Taoyuan T2. Ask the 3 Jan operator to confirm the later 19:20 pick-up (requested, pending; booked time is 17:20) and that the driver will meet us at Terminal 2 (SQ878 lands there; the voucher is printed with Terminal 1). Driver details arrive 3 h–1 day before; turn on 'allow others to add me as a friend' in the messaging app",
   "Airport van Singapore (Kelvin): 3 Jan 07:45 and 08:00 pick-ups → Changi T3; 8 Jan Changi → home after SQ879 lands 22:20 — booked; correct his message (3 Jan is a Sunday; return is 8 Jan 2027, not 2026)",
   "Train back Wed 6 Jan: Fulong 福隆 14:43 → Taipei 15:42, express 自強 221, 4 seats, ~NT$183 each: book on railway.gov.tw or at a station. The 08:33 train out needs no booking",
   "Electric tuk-tuks 嘟嘟車 at Fulong 福隆, Wed 6 Jan ~09:50, 2 × 3-seat (~NT$700 / 1.5 h each): call Shengyi Giant 生益捷安特 +886 2 2499 1302. Ask who may drive, what ID they need, and that tuk-tuks can enter the tunnel",
