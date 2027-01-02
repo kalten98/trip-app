@@ -704,7 +704,7 @@
   function wetHtml(i, d) {
     var opts = (T.days[i].wet_options || []).filter(function (o) { return o.id !== d.swapped && ideaById(o.id); });
     if (!opts.length) return "";
-    return '<div class="card" style="margin-top:10px"><div class="kind k-travel">' + ICON.rain + (d.swapped ? 'Other wet-weather plan' : 'Wet-weather plans') + ' <span class="zh">雨天備案</span></div>' +
+    return '<div class="card" style="margin-top:10px"><div class="kind k-travel">' + (T.days[i].options_title ? ICON.swap : ICON.rain) + (T.days[i].options_title ? esc(T.days[i].options_title) + ' <span class="zh">' + esc(T.days[i].options_title_zh || "") : (d.swapped ? 'Other wet-weather plan' : 'Wet-weather plans') + ' <span class="zh">雨天備案') + '</span></div>' +
       '<div class="small muted" style="margin-top:6px">Tap to switch this day, on this phone only. Undo brings the original plan back.</div><div class="actions">' +
       opts.map(function (o) { return '<button class="btn" data-swapto="' + d.date + '" data-swapid="' + esc(o.id) + '">' + ICON.swap + esc(o.label) + '</button>'; }).join("") + '</div></div>';
   }
